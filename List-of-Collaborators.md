@@ -6,8 +6,6 @@ The following is the current list of collaborators contributing to the SproutCor
 
 ### Project Owners
 
-* Tyler Keating
-
 ### Reviewers
 
 ### Committers
