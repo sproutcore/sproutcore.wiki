@@ -24,10 +24,7 @@ Each Project Owner is responsible for determining who is given commit access to 
 
 * Is a Contributor.
 * Has had at least five to ten pull requests accepted to the project.
-* Has included quality unit tests with each bug fix or feature addition.
-* Has demonstrated a understanding of the architecture of the project.
-* Has shown a commitment to documentation.
-* Has demonstrated good judgment and collaboration skills.
+* Is recommended by a Reviewer.
 
 The Project Owner can appoint as many Committers as he or she feels is necessary to meet the demands of the individual project and can remove inactive Committers at any time.
 
