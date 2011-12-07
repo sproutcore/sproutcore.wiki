@@ -14,6 +14,8 @@ The following is the current list of developers contributing to the SproutCore p
 ### Reviewers
 
 * etgryphon (Evin Grano)
+* FrozenCanuck (Michael Cohen)
+* juanpin (Juan Pinzon)
 * onkis (Mike Ball)
 * publickeating (Tyler Keating)
 
@@ -35,6 +37,7 @@ The following is the current list of developers contributing to the SproutCore p
 
 ### Reviewers
 
+* juanpin (Juan Pinzon)
 * publickeating (Tyler Keating)
 
 ### Committers
