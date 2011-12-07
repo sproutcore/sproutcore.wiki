@@ -1,3 +1,5 @@
+Note: This is a draft document and may change significantly before being finalized!
+
 # Collaborator Guidelines
 ## Introduction
 The following guidelines describe how SproutCore is maintained and improved through the combined efforts of a community of collaborators working together to create the best and most fully featured client-side JavaScript development framework.  
