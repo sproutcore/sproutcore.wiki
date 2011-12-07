@@ -1,4 +1,6 @@
 Welcome to the SproutCore wiki!
 
-Learn more about how to contribute with our [Contribution Guidelines](https://github.com/sproutcore/sproutcore/wiki/Collaborator-Guidelines) and [Code Quality Guidelines](https://github.com/sproutcore/sproutcore/wiki/Code-Contribution-Guidelines)
+* Read about recent developments on our [Blog](http://blog.sproutcore.com/).
+* Get familiar with developing SproutCore applications using the [Guides](http://guides.sproutcore.com/).
+* Learn more about how to contribute with our [Contribution Guidelines](https://github.com/sproutcore/sproutcore/wiki/Collaborator-Guidelines) and [Code Quality Guidelines](https://github.com/sproutcore/sproutcore/wiki/Code-Contribution-Guidelines).
 
