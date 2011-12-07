@@ -8,6 +8,8 @@ If you are interested in contributing to the growth and development of SproutCor
 
 This is a living document and will be re-evaluated and updated as it is put to use.  If you know of any way that we can improve our processes, please use [sproutcore-dev@googlegroups.com](mailto:sproutcore-dev@googlegroups.com) for suggestions.
 
+The current list of collaborators is maintained [here](https://github.com/sproutcore/sproutcore/wiki/List-of-Collaborators).
+
 ## What is SproutCore?
 From a developmental viewpoint, SproutCore is not just a single JavaScript framework, but a collection of projects, the most notable being: [sproutcore/sproutcore](https://github.com/sproutcore/sproutcore), the aforementioned JavaScript framework; [sproutcore/abbot](https://github.com/sproutcore/abbot), the build tools and development server and [sproutcore/sproutguides](https://github.com/sproutcore/sproutguides), the user guides.  
 
