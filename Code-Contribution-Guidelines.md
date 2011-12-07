@@ -1,3 +1,5 @@
+Note: This is a draft document and may change significantly before being finalized!
+
 # Code Contribution Guidelines
 
 The following policy describes the standards that should be met for all code acceptance.  Adherence to the policy is strongly recommended, since the future costs of repairing sloppy work are greater than the upfront costs of preventing it.
