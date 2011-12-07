@@ -19,6 +19,8 @@ The following is the current list of developers contributing to the SproutCore p
 
 ### Committers
 
+* Under review (Dec. 7th, 2011)
+
 ### Contributors
 
 * [see here](https://github.com/sproutcore/sproutcore/contributors)
@@ -36,5 +38,9 @@ The following is the current list of developers contributing to the SproutCore p
 * publickeating (Tyler Keating)
 
 ### Committers
+
+* Under review (Dec. 7th, 2011)
+
+### Contributors
 
 * [see here](https://github.com/sproutcore/abbot/contributors)
