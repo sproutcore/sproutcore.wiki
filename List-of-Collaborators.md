@@ -1,15 +1,17 @@
 # List of Collaborators
 
-The following is the current list of developers contributing to the SproutCore projects.  If you would like to support the development of SproutCore, please review the [Collaborator Guidelines](https://github.com/sproutcore/sproutcore/wiki/Collaborator-Guidelines) and consider taking on one of the roles.
+The following is the current list of developers contributing to the SproutCore projects.  If you would like to support the development of SproutCore, please review the [Collaborator Guidelines](https://github.com/sproutcore/sproutcore/wiki/Collaborator-Guidelines) and consider taking on one of the roles.  To get a promotion to committer or reviewer status, contact one of the other reviewers below to have them sponsor you.
+
+If you have a pull request you need someone to review, feel free to contact any of the reviewers on the list below.  If you have a pull request that has been approved by a reviewer, you can contact any of the committers to have them merge it in for you.
 
 ## Project: sproutcore
 
 ### Project Owners
 
-* charlesjolley (Charles Jolley)
+* charlesjolley (Charles Jolley) [honorary]
+* publickeating (Tyler Keating)
 * etgryphon (Evin Grano)
 * juanpin (Juan Pinzon)
-* publickeating (Tyler Keating)
 
 ### Reviewers
 
@@ -31,9 +33,9 @@ The following is the current list of developers contributing to the SproutCore p
 
 ### Project Owners
 
-* charlesjolley (Charles Jolley)
-* juanpin (Juan Pinzon)
+* charlesjolley (Charles Jolley) [Honorary]
 * publickeating (Tyler Keating)
+* juanpin (Juan Pinzon)
 
 ### Reviewers
 
