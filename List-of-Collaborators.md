@@ -8,19 +8,19 @@ If you have a pull request you need someone to review, feel free to contact any 
 
 ### Project Owners
 
-* charlesjolley (Charles Jolley) [honorary]
-* publickeating (Tyler Keating)
+* charlesjolley (Charles Jolley) [Honorary]
 * etgryphon (Evin Grano)
 * juanpin (Juan Pinzon)
+* publickeating (Tyler Keating)
 
 ### Reviewers
 
 * etgryphon (Evin Grano)
 * FrozenCanuck (Michael Cohen)
+* geoffreyd (Geoffrey Donaldson)
 * juanpin (Juan Pinzon)
 * onkis (Mike Ball)
 * publickeating (Tyler Keating)
-* geoffreyd (Geoffrey Donaldson)
 
 ### Committers
 
@@ -35,8 +35,8 @@ If you have a pull request you need someone to review, feel free to contact any 
 ### Project Owners
 
 * charlesjolley (Charles Jolley) [Honorary]
-* publickeating (Tyler Keating)
 * juanpin (Juan Pinzon)
+* publickeating (Tyler Keating)
 
 ### Reviewers
 
