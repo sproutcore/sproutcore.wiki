@@ -20,6 +20,7 @@ If you have a pull request you need someone to review, feel free to contact any 
 * juanpin (Juan Pinzon)
 * onkis (Mike Ball)
 * publickeating (Tyler Keating)
+* geoffreyd (Geoffrey Donaldson)
 
 ### Committers
 
