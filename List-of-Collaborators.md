@@ -24,11 +24,14 @@ If you have a pull request you need someone to review, feel free to contact any 
 
 ### Committers
 
-* Under review (Dec. 7th, 2011)
+* geojeff (Jeff Pittman)
+* sevifives (Jason Dooley)
+* tim-evans (Tim Evans)
+* workmanw (Wesley Workman)
 
 ### Contributors
 
-* [see here](https://github.com/sproutcore/sproutcore/contributors)
+* See the full list [here](https://github.com/sproutcore/sproutcore/contributors)
 
 ## Project: abbot
 
@@ -49,4 +52,4 @@ If you have a pull request you need someone to review, feel free to contact any 
 
 ### Contributors
 
-* [see here](https://github.com/sproutcore/abbot/contributors)
+* See the full list [here](https://github.com/sproutcore/abbot/contributors)
