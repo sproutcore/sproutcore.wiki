@@ -25,6 +25,8 @@ If you have a pull request you need someone to review, feel free to contact any 
 ### Committers
 
 * geojeff (Jeff Pittman)
+* mauritslamers (Maurits Lamers)
+* mitchless (Mitch Oliver)
 * sevifives (Jason Dooley)
 * tim-evans (Tim Evans)
 * workmanw (Wesley Workman)
