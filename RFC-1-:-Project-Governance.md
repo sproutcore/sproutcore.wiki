@@ -1,9 +1,13 @@
 # RFC 1 : Project Governance
 
 Author: unicoletti
+
 Created: 12/15/2011
+
 Implemented: 12/15/2011
+
 Status: open
+
 Voting history: -
 
 ## Description
