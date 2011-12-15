@@ -27,7 +27,7 @@ The rules established by this RFC must be applied in the following cases:
 7. Anything dealing with relationships with external entities (e.g. Apple, Ember.js)
 8. Anything that might be controversial
 
-# Rules
+## Rules
 
 Whenever a condition arises that is comprised under the scope established in the previous section the Project Owners will ensure that the following process is followed:
 
