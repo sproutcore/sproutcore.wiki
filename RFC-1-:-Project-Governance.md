@@ -19,7 +19,7 @@ This RFC describes the governance rules for the projects under the Sproutcore gi
 The rules established by this RFC must be applied in the following cases:
 
 1. Any change to project membership (new committers, removing inactive members)
-2. Changes to project infrastructure (e.g. tool, location or hoting)
+2. Changes to project infrastructure (e.g. tool, location or hosting)
 3. Anything that could cause backward compatibility issues
 4. Adding substantial amounts of new code
 5. Changing inter-subsystem APIs, or objects
