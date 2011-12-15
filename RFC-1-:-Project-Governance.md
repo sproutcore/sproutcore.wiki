@@ -12,7 +12,7 @@ Voting history: -
 
 ## Description
 
-This RFC describes the governance rules for the projects under the Sproutcore github account. It may be changed by a new discussion and voting process as outlined in this RFC.
+This RFC describes the governance rules for the projects under the Sproutcore github account. It may be changed by following the rules outlined in this RFC.
 
 ## Scope
 
@@ -50,3 +50,11 @@ RFCs must be added as wiki pages to the relevant project. They must have:
 * a brief introduction
 * a detailed description (can be break up in different sections according to RFC complexity)
 * a recording of each discussion and voting history
+
+## Bootstrapping
+
+This RFC must be bootstrapped by initially receiving endorsement by at least one committer, reviewer, owner or administrator.
+
+## Outcome
+
+If approved this RFC prescribes that it be mandatorily applied to any item stated in the _Scope_ paragraph.
