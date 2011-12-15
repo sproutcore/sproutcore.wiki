@@ -32,12 +32,12 @@ The rules established by this RFC must be applied in the following cases:
 Whenever a condition arises that is comprised under the scope established in the previous section the Project Owners will ensure that the following process is followed:
 
 1. redaction of a new RFC under the project wiki by the proposing/interested party. Only a Committer, Reviewer, Owner or Administrator can submit new RFCs. RFCs written by other parties must be endorsed by one of these roles. Endorsement implies responsibility and must be stated in the RFC heading
-2. opening of a discussion thread on the Sproutcore developers user group. The discussion should stay open for at least one working week 
-3. after the discussion has ended the RFC is put up for voting or can be closed immediately if it did not gather enough support
-4. the voting should occur on the Sproutcore developers user group by starting a new thread. Each committer, reviewer and owner gets a vote. Contributors, users or any other entity do not get a vote. +1 indicates support, 0,+0,-0 indicate no opinion, mild support and mild disagreement, -1 indicates a veto. -1 votes must be justified in the spirit of true collaboration
-5. if the RFC has at least 2 votes it is considered adopted and the proposing party can take whatever action the RFC prescribes. If the RFC does not get 2 votes or is vetoed it is not approved and its status is withdrawn
+2. opening of a discussion thread on the Sproutcore developers user group. The discussion should stay open for at least one working week to allow for sufficient review
+3. after the discussion has ended or one working week the RFC can be put up for voting or can be closed if it did not gather enough support
+4. the voting should occur on the Sproutcore developers user group by starting a new thread. Each committer, reviewer and owner gets a vote. Contributors, users or any other entity do not get a vote. +1 indicates support, 0,+0,-0 indicate no opinion, mild support, mild disagreement, -1 indicates a veto. -1 votes must be justified in the spirit of true collaboration
+5. if the RFC has at least 2 votes and no vetoes it is considered adopted and the proposing party can take whatever action the RFC prescribes. If the RFC does not get 2 votes or is vetoed it is not approved and its status is withdrawn
 6. the status of an adopted RFC becomes implemented when work has been completed
-7. a withdrawn RFC can be put up for a new discussion and voting session an unlimited number of times, provided that at least one month has passed between each session. The RFC should also be amended so that is is not identical in meaning to that previously withdrawn
+7. a withdrawn RFC can be put up for a new discussion and voting session an unlimited number of times, provided that at least one month has passed between each session. The RFC should also be amended so that is is not identical in meaning to the version previously withdrawn
 
 After an RFC has been subject to discussion and voting the outcome of these two phases must be recorded by the proposer in the RFC itself.
 
