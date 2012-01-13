@@ -1,6 +1,6 @@
 # Work Logs
 
-This page contains the current Work Logs for open (Work Orders)[https://github.com/sproutcore/sproutcore/wiki/Work-Orders].  
+This page contains the current Work Logs for open [Work Orders](https://github.com/sproutcore/sproutcore/wiki/Work-Orders).  
 
 ## [Work Log: Fix Unit Tests](#fix-unit-tests)
 
