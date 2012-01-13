@@ -2,7 +2,7 @@
 
 This page contains the current Work Logs for open (Work Orders)[https://github.com/sproutcore/sproutcore/wiki/Work-Orders].  
 
-## [Work Log: Fix Unit Tests](https://github.com/sproutcore/sproutcore/wiki/_preview#wiki-fix-unit-tests)
+## [Work Log: Fix Unit Tests](#fix-unit-tests)
 
 **AJAX**
 
