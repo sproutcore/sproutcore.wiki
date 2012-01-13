@@ -4,7 +4,7 @@ The SproutCore development effort is in a large part based on a proposal system,
 
 Open work orders are listed below.  Please consider volunteering to work on a proposal and indicate your efforts so that the work isn't duplicated.  Ideally, we would like to see volunteers self-organize into dedicated work teams as necessary so that the work orders don't stall if one volunteer has other commitments to attend to.
 
-## Work Order: Fix Unit Tests
+## [Work Order: Fix Unit Tests](#fix-unit-tests)
 
 ### Info
 **Date:** Jan. 13, 2012
