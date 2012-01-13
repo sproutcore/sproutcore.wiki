@@ -17,6 +17,8 @@ To keep this page readable, the open Work Logs are tracked [here](https://github
 
 **Blocked by:** none
 
+**Work log:** [here](https://github.com/sproutcore/sproutcore/wiki/Work-Logs#wiki-fix-unit-tests)
+
 ### Description
 The required work includes submitting fixes to ensure that all unit tests pass in master.  This should be done in order to release version 1.7 final.  Please attach your name(s) to a framework's unit tests if you are going to work on fixing them.  The unit tests are accessible at these URLs:
 
