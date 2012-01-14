@@ -27,6 +27,7 @@ This page contains the current Work Logs for open [Work Orders](https://github.c
 **DATASTORE**
 
 - 01/13: 1 failing test.  Chrome 16.0.912.75 (OS 10.7.2)
+- 01/13: Wesley Workman (workmanw) working on it
 
 **DATETIME**
 
@@ -43,6 +44,7 @@ This page contains the current Work Logs for open [Work Orders](https://github.c
 **FOUNDATION**
 
 - 01/13: 1 failing test.  Chrome 16.0.912.75 (OS 10.7.2)
+- 01/13: Wesley Workman (workmanw) working on it
 
 **JQUERY**
 
