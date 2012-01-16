@@ -10,17 +10,6 @@ To keep this page readable, the open Work Logs are tracked [here](https://github
 
 ## [Work Order: Cleanup of Unused Frameworks](#clean-unused-frameworks)
 
-### Info
-**Date:** Jan. 16, 2012
-
-**Originating Proposal:** [#649](https://github.com/sproutcore/sproutcore/issues/649)
-
-**Target:** 1.7.2
-
-**Blocked by:** none
-
-**Work log:** [here](https://github.com/sproutcore/sproutcore/wiki/Work-Logs#clean-unused-frameworks)
-
 ### Description
 
 Some of the unused and incomplete frameworks should be removed from the framework.  The following list describes the actions for each target framework.
@@ -39,20 +28,19 @@ Some of the unused and incomplete frameworks should be removed from the framewor
 2. The removed frameworks are gone and there are no references to the frameworks in the build tools.
 3. The changes are described in CHANGELOG.md
 
-***
-
-## [Work Order: Fix Unit Tests](#fix-unit-tests)
-
 ### Info
-**Date:** Jan. 13, 2012
+**Date:** Jan. 16, 2012
 
-**Originating Proposal:** (typically this would be a Github issue)
+**Originating Proposal:** [#649](https://github.com/sproutcore/sproutcore/issues/649)
 
 **Target:** 1.7.2
 
 **Blocked by:** none
 
-**Work log:** [here](https://github.com/sproutcore/sproutcore/wiki/Work-Logs#wiki-fix-unit-tests)
+**Work log:** [here](https://github.com/sproutcore/sproutcore/wiki/Work-Logs#clean-unused-frameworks)
+***
+
+## [Work Order: Fix Unit Tests](#fix-unit-tests)
 
 ### Description
 The required work includes submitting fixes to ensure that all unit tests pass in master.  This should be done in order to release version 1.7 final.  Please attach your name(s) to a framework's unit tests if you are going to work on fixing them.  The unit tests are accessible at these URLs:
@@ -74,3 +62,14 @@ The required work includes submitting fixes to ensure that all unit tests pass i
 
 ### Acceptance Criteria
 All unit tests pass.
+
+### Info
+**Date:** Jan. 13, 2012
+
+**Originating Proposal:** (typically this would be a Github issue)
+
+**Target:** 1.7.2
+
+**Blocked by:** none
+
+**Work log:** [here](https://github.com/sproutcore/sproutcore/wiki/Work-Logs#wiki-fix-unit-tests)
