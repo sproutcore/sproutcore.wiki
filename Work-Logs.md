@@ -19,6 +19,7 @@ This page contains the current Work Logs for open [Work Orders](https://github.c
 - 01/13: Tyler Keating (tyler@sproutcore.com) working on it
 - 01/13: Proposed fix for all tests: https://github.com/sproutcore/sproutcore/pull/658
 - 01/13: NOTE: I would like to see if I can make the proposed fix slightly less verbose when comparing versions and I would like to also go through all previous uses of SC.browser values and set them up with the new usage.  In particular, a lot of existing version comparisons fail if the version contains a letter like 'b' for beta and a lot of existing comparisons aren't very future proof.
+- 01/15: Tyler Keating - Finished fixing up the SC.browser fixes, fixed a few potentially problematic version comparisons in the framework and added more unit tests.  I will merge this in if I don't hear otherwise in a few days: https://github.com/sproutcore/sproutcore/pull/658
 
 **CORE_FOUNDATION**
 
