@@ -6,6 +6,41 @@ Open work orders are listed below.  Please consider volunteering to work on a pr
 
 To keep this page readable, the open Work Logs are tracked [here](https://github.com/sproutcore/sproutcore/wiki/Work-Logs).
 
+***
+
+## [Work Order: Cleanup of Unused Frameworks](#clean-unused-frameworks)
+
+### Info
+**Date:** Jan. 16, 2012
+
+**Originating Proposal:** [#649](https://github.com/sproutcore/sproutcore/issues/649)
+
+**Target:** 1.7.2
+
+**Blocked by:** none
+
+**Work log:** [here](https://github.com/sproutcore/sproutcore/wiki/Work-Logs#clean-unused-frameworks)
+
+### Description
+
+Some of the unused and incomplete frameworks should be removed from the framework.  The following list describes the actions for each target framework.
+
+**sproutcore/animation** Deprecate for 1.7.2.
+
+**sproutcore/documentation** Remove for 1.7.2.
+
+**sproutcore/mini** Remove for 1.7.2.  Fix up Abbot if necessary.
+
+**sproutcore/table** Deprecate for 1.7.2.
+
+### Acceptance Criteria
+
+1. The deprecated frameworks are still accessible and log deprecation warnings if used.
+2. The removed frameworks are gone and there are no references to the frameworks in the build tools.
+3. The changes are described in CHANGELOG.md
+
+***
+
 ## [Work Order: Fix Unit Tests](#fix-unit-tests)
 
 ### Info
