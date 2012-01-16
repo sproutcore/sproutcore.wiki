@@ -30,14 +30,11 @@ Some of the unused and incomplete frameworks should be removed from the framewor
 
 ### Info
 **Date:** Jan. 16, 2012
-
 **Originating Proposal:** [#649](https://github.com/sproutcore/sproutcore/issues/649)
-
 **Target:** 1.7.2
-
 **Blocked by:** none
-
 **Work log:** [here](https://github.com/sproutcore/sproutcore/wiki/Work-Logs#clean-unused-frameworks)
+
 ***
 
 ## [Work Order: Fix Unit Tests](#fix-unit-tests)
@@ -65,11 +62,7 @@ All unit tests pass.
 
 ### Info
 **Date:** Jan. 13, 2012
-
 **Originating Proposal:** (typically this would be a Github issue)
-
 **Target:** 1.7.2
-
 **Blocked by:** none
-
 **Work log:** [here](https://github.com/sproutcore/sproutcore/wiki/Work-Logs#wiki-fix-unit-tests)
