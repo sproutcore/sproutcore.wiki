@@ -37,6 +37,7 @@ This page contains the current Work Logs for open [Work Orders](https://github.c
 
 - 01/13: 1 failing test.  Chrome 16.0.912.75 (OS 10.7.2)
 - 01/13: Wesley Workman (workmanw) working on it
+- 01/21: Wesley Workman (workmanw) Seems the broken test was added to prove a problem, but never fixed. (469a15faa25)
 
 **DATETIME**
 
