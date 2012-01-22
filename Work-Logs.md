@@ -55,6 +55,7 @@ This page contains the current Work Logs for open [Work Orders](https://github.c
 
 - 01/13: 1 failing test.  Chrome 16.0.912.75 (OS 10.7.2)
 - 01/13: Wesley Workman (workmanw) working on it
+- 01/22: Wesley Workman (workmanw) Seems we had 2 failing tests. One of which I've fixed in an open pull request (https://github.com/sproutcore/sproutcore/pull/696).
 
 **JQUERY**
 
