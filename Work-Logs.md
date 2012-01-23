@@ -32,6 +32,7 @@ This page contains the current Work Logs for open [Work Orders](https://github.c
 **CORE_FOUNDATION**
 
 - 01/13: 12 failing tests, 13 warnings.  Chrome 16.0.912.75 (OS 10.7.2)
+- 01/23: Wesley Workman (workmanw): Working on it.
 
 **DATASTORE**
 
