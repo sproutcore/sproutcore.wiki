@@ -64,6 +64,7 @@ This page contains the current Work Logs for open [Work Orders](https://github.c
 **RUNTIME**
 
 - 01/13: 2 failing tests, 2 warnings.  Chrome 16.0.912.75 (OS 10.7.2)
+- 01/22: Wesley Workman (workmanw): I believe I've fixed the failed unit tests here: https://github.com/sproutcore/sproutcore/pull/697
 
 **ROUTING**
 
