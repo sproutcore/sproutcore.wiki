@@ -4,12 +4,6 @@ This page contains the current Work Logs for open [Work Orders](https://github.c
 
 ***
 
-## [Work Log: Cleanup of Unused Frameworks](#clean-unused-frameworks)
-
-**Accompanying work order:** [here](https://github.com/sproutcore/sproutcore/wiki/Work-Orders#wiki-clean-unused-frameworks)
-
-***
-
 ## [Work Log: Fix Unit Tests](#fix-unit-tests)
 
 **Accompanying work order:** [here](https://github.com/sproutcore/sproutcore/wiki/Work-Orders#wiki-fix-unit-tests)
@@ -81,3 +75,9 @@ This page contains the current Work Logs for open [Work Orders](https://github.c
 **TEMPLATE_VIEW**
 
 - 01/13: 2 warnings.  Chrome 16.0.912.75 (OS 10.7.2)
+
+***
+
+<strike>## Work Log: Cleanup of Unused Frameworks</strike>
+
+- 01/28: Tyler Keating completed
