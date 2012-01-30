@@ -48,6 +48,7 @@ This page contains the current Work Logs for open [Work Orders](https://github.c
 **FORMATTERS**
 
 - 01/13: 157 failing tests!  Chrome 16.0.912.75 (OS 10.7.2)
+- 01/30: Jeff Pittman (geojeff) working on it
 
 **FOUNDATION**
 
