@@ -52,6 +52,7 @@ This page contains the current Work Logs for open [Work Orders](https://github.c
 - 01/30: Jeff Pittman (geojeff) Adding this line to the frameworks/SproutCore/Buildfile makes the tests pass:
  config :formatters,      :required => [:runtime, :foundation] 
 Grepping on SC.DateFormatter finds no use within SproutCore, and I don't find it in the docs, btw.
+- 01/30: Jeff Pittman (geojeff) Went ahead and made a pull request for adding the Buildfile entry -- we can write some docs before the final release for it. https://github.com/sproutcore/sproutcore/pull/708
  
 **FOUNDATION**
 
