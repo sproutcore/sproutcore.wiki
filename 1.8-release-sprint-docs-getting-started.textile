@@ -135,11 +135,11 @@ To start building our views, let's open +resources/templates/todos.handlebars+. 
 
 Go ahead and replace that with:
 
-<html filename="apps/todos/resources/templates/todos.handlebars">
+<html-tag filename="apps/todos/resources/templates/todos.handlebars">
 <h1>Todos</h1>
 <input id="new-todo" type="text"
        placeholder="What needs to be done?" >
-</html>
+<slash-html>
 
 NOTE: For more information about using Handlebars, visit the "Handlebars website":http://www.handlebarsjs.com/. To learn more about using Handlebars with SproutCore, make sure to check out the "Using Handlebars Template":http://guides-redesign.strobeapp.com/using_handlebars.html guide.
 
@@ -180,26 +180,26 @@ Since <code>CreateTodoView</code> contains a text field, we create a subclass of
 
 Now that we have defined our view, we need to attach it to HTML in our Handlebars template.  Wrap the <code><input></code> like so:
 
-<html filename="apps/todos/resources/templates/todos.handlebars">
+<html-tag filename="apps/todos/resources/templates/todos.handlebars">
 <h1>Todos</h1>
 {{#view Todos.CreateTodoView}}
 <input id="new-todo" type="text"
        placeholder="What needs to be done?" />
 {{/view}}
-</html>
+<slash-html>
 
 +#view+ is a Handlebars block helper that assigns a <code>SC.TemplateView</code> to a section of HTML. This means that the behavior described in the specified view, such as event handling, will get associated with the HTML inside the block.
 
 Now that we have an interface to create new todos, let's create the interface to display them.  We'll use the Handlebars +#collection+ helper to display a list of items. +#collection+ will create an instance of <code>SC.TemplateCollectionView</code> that renders every item in its underlying Array using the enclosed HTML.
 
-<html filename="in apps/todos/resources/templates/todos.handlebars">
+<html-tag filename="in apps/todos/resources/templates/todos.handlebars">
 <!-- at the end of the file -->
 
 {{#collection SC.TemplateCollectionView ¬
   contentBinding="Todos.todoListController"}}
   {{content.title}}
 {{/collection}}
-</html>
+<slash-html>
 
 WARNING: We are using a continuation character (¬) to indicate that the lines should be entered unbroken.
 
@@ -221,14 +221,14 @@ We now have the ability to add todos, but no way to mark them as done. Before th
 
 The first thing we need to do is add a checkbox to each todo list item. As was mentioned earlier, if we want to handle events, such as user input, we need a view to manage that portion of HTML. In this case, we are adding a checkbox and want to be notified whenever the value of the checkbox is changed by the user. Remember that we can assign views using the +#view+ helper and provide the HTML content for the assigned view in our template.  However, we can also reference views that provide their own HTML content using the +view+ helper &mdash; notice the lack of the #.  For instance, we may want to create a complex view that will be used repeatedly and don't want to have to update all the templates whenever it needs to be updated.  Here's what the todo list looks like after updating it in +todos.handlebars+:
 
-<html filename="in apps/todos/resources/templates/todos.handlebars">
+<html-tag filename="in apps/todos/resources/templates/todos.handlebars">
 <!-- replacing the previous code -->
 
 {{#collection SC.TemplateCollectionView ¬
   contentBinding="Todos.todoListController"}}
   {{view Todos.MarkDoneView}}
 {{/collection}}
-</html>
+<slash-html>
 
 Now let's implement the <code>Todos.MarkDoneView</code>, which we just referenced. Since our view implements a checkbox, we will subclass the <code>SC.Checkbox</code> control. This gives the view a +value+ property that reflects the value in the DOM, as well as a +title+ property that displays a label for the checkbox.
 
@@ -271,13 +271,13 @@ h3. The More You Know
 
 We can now create todos and mark them as being complete. While 76% of all statistics are made up, let's see if we can display more accurate information from the data we have.  At the top of our list, let's display the number of todos remaining. Open +todos.handlebars+ and insert this new view:
 
-<html filename="in apps/todos/resources/templates/todos.handlebars">
+<html-tag filename="in apps/todos/resources/templates/todos.handlebars">
 <!-- after the Todos.CreateTodoView -->
 
 {{#view Todos.StatsView id="stats"}}
   {{displayRemaining}} remaining
 {{/view}}
-</html>
+<slash-html>
 
 Handlebars expressions, like {{displayRemaining}}, allows us to automatically update the DOM when a property on our view changes. In this case, we're saying that the content of the <code>Todos.StatsView</code> should be bound to the value of the view's +displayRemaining+ property.  As with the other bindings, this will be updated for us automatically whenever the value changes.
 
@@ -352,7 +352,7 @@ Todos.todoListController = SC.ArrayController.create({
 
 Next, let's add a button to our template. Open +todos.handlebars+ and add a button inside the HTML for <code>StatsView</code> as shown here:
 
-<html filename="in apps/todos/resources/templates/todos.handlebars">
+<html-tag filename="in apps/todos/resources/templates/todos.handlebars">
 <!-- updating existing code -->
 
 {{#view Todos.StatsView id="stats"}}
@@ -363,7 +363,7 @@ Next, let's add a button to our template. Open +todos.handlebars+ and add a butt
   {{/view}}
   {{displayRemaining}} remaining.
 {{/view}}
-</html>
+<slash-html>
 
 We've defined an instance of <code>SC.Button</code>, which calls a method on an object when it is clicked. In this case we've told the button to call the +clearCompletedTodos+ method (its action) on the +Todos.todoListController+ object (its target).
 
