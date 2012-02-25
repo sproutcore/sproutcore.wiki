@@ -10,10 +10,11 @@
 
 Make comments here if you have them:
 
+- blah blah
 
 -----
 
-New getting_started textile content:
+New getting_started textile content (Copy from here down, and paste into a .textile page in your sproutguides/sources directory, then view with 'guides preview'):
 
 
 h2. Getting Started
