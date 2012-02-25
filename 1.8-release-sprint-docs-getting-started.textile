@@ -1,16 +1,16 @@
-- [geojeff, Friday afternoon, night] Started on it based on tce's new todos ... 
+* [geojeff, Friday afternoon, night] Started on it based on tce's new todos ... 
 
-  - [geojeff, Saturday] Continuing...
+** [geojeff, Saturday] Continuing...
 
-- [geojeff] Added a basic statechart to the Todos app. It does add a little complexity, but not much, and the payoff for getting off to the right start is great. Also, the main function is simplified, in exchange.
+* [geojeff] Added a basic statechart to the Todos app. It does add a little complexity, but not much, and the payoff for getting off to the right start is great. Also, the main function is simplified, in exchange.
 
-- [geojeff] Am taking the approach where you assume that a person should be able to copy and paste all the code, file by file as they go through the narrative. They could clone the repo and examine the code instead. The code is substantial, even for Todos, so it is reasonable to expect that most people will take advantage of the cloning opportunity.
+* [geojeff] Am taking the approach where you assume that a person should be able to copy and paste all the code, file by file as they go through the narrative. They could clone the repo and examine the code instead. The code is substantial, even for Todos, so it is reasonable to expect that most people will take advantage of the cloning opportunity.
 
-- [geojeff] **Todos code updates:** 
+* [geojeff] **Todos code updates:** 
 
-  - Don't forget to change the actual Todos code from controllers/todo.js to controllers/todos.js, and in there todoController to todosController.
+** Don't forget to change the actual Todos code from controllers/todo.js to controllers/todos.js, and in there todoController to todosController.
 
-  - Add statechart.js and remove most code from main.js
+** Add statechart.js and remove most code from main.js
 
 -----
 
