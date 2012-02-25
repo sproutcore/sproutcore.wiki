@@ -39,22 +39,24 @@ h3. Following Along
 
 You will benefit from carefully following the instructions in this guide, to create directories, to type in code (or to copy and paste it), because it will register in your mind more solidly. However, you can access the finished source code for this application on "Github":https://github.com/sproutcore/Todos-Example/. To see it in action, click "here":http://github/sproutcore/sproutcore. [TODO] need a demo app url [ATTN: tce]
 
-There is also a screencast available on "Vimeo":http://vimeo.com. [TODO] Make a new screencast or remove this. [ATTN: geojeff, who will use ScreenFlow to make a new one]
+There is also a screencast available on "Vimeo":http://vimeo.com. [TODO] [ATTN: geojeff, who will use ScreenFlow to make a new one]
 
 h3. Installing SproutCore
 
-This guide assumes you have successfully installed SproutCore 1.8 with the Mac OS X installer or the Windows installer <a href="http://www.sproutcore.com/install/?redirect=1" onclick="_gaq.push(['_trackEvent', 'Download', 'Guides']);">(Installers)</a>. Or, to install on Linux, try this [script]().
+This guide assumes you have successfully installed SproutCore 1.8 with the Mac OS X installer or the Windows installer <a href="http://www.sproutcore.com/install/?redirect=1" onclick="_gaq.push(['_trackEvent', 'Download', 'Guides']);">(Installers)</a>. Or, to install on Linux, try this <link>script</link>. [TODO] Add link to unicolet's Linux script.
 
 h3. Creating A New SproutCore Application
 
-First, in some area of your hard drive, make a sproutcore directory. We will assume here that this is ~/somewhere/sproutcore. This sproutcore directory can be your place for all things SproutCore. Change directory to ~/somewhere/sproutcore, then do this.
+First, in some area of your hard drive where you develop software, make a sproutcore directory: ~/somewhere/sproutcore. This directory can be your place for all things SproutCore. Change directory to ~/somewhere/sproutcore, then do this.
 
 <shell>
+$ pwd 
+    ~/somewhere/
 $ mkdir learning_sc
 $ cd learning_sc
 </shell>
 
-Now you have a learning_sc project directory, ~/somewhere/sproutcore/learning_sc. We will build several SproutCore apps in this project space, directory-by-directory and file-by-file, as we go.
+Now you have a learning_sc project directory, ~/somewhere/sproutcore/learning_sc. We will build several SproutCore apps in this project space, directory-by-directory and file-by-file.
 
 The first app we will make is called Todos. This will be the directory structure for the Todos app:
 
@@ -87,61 +89,64 @@ The first app we will make is called Todos. This will be the directory structure
 ****** *fixtures/*
 ******* *todo.js*
 
-And again, with descriptions of each item:
+Here is that directory structure again, with descriptions for each item:
 
-* *learning_sc/* - _The project directory, for holding several apps_
-** *Buildfile* - _Configuration for apps_
-** *README.md* - _Describes your app and how to use it_
+* *learning_sc/*
+** *Buildfile*             | _Configuration for apps_
+** *README.md*             | _Describes your app and how to use it_
 ** *apps/*
-*** *todos/* - _The todos app directory. In code, the app is called Todos_
-**** *core.js* - _Todos app creation code_
-**** *main.js* - _Todos.main function, which adds a data store, and calls the Todos.mainPage view_
-**** *theme.js* - _Adds a Todos.Theme based on the SproutCore Ace theme_
-**** *states.js* - _Contains main app states and substates_
-**** *resources/* - _Directory for main view html, js, css, and associated image files_
-***** *loading.rhtml* - _A short html file to show when the app is loading_
-***** *main_page.js* - _The Todos.mainPage view_
-***** *_theme.css* - _Contains per directory theme setup_
-***** *body.css* - _Defines css for default page content_
-***** *header.css* - _Defines css for the top toolbar_
-***** *new_todo.css* - _Defines css for the new todo title text field_
-***** *todo_item.css* - _Defines css for todo items in the main list view_
+*** *todos/*
+**** *core.js*             | _Todos app creation code_
+**** *main.js*             | _Adds a data store, and calls the Todos.mainPage view_
+**** *theme.js*            | _Adds a Todos.Theme based on the SproutCore Ace theme_
+**** *states.js*           | _Contains main app states and substates_
+**** *resources/*
+***** *loading.rhtml*      | _A short html file to show when the app is loading_
+***** *main_page.js*       | _The Todos.mainPage view_
+***** *_theme.css*         | _Contains per directory theme setup_
+***** *body.css*           | _Defines css for default page content_
+***** *header.css*         | _Defines css for the top toolbar_
+***** *new_todo.css*       | _Defines css for the new todo title text field_
+***** *todo_item.css*      | _Defines css for todo items in the main list view_
 **** *views/*
-***** *todo_item.js* - _TodoItem code for a checkbox and a title_
+***** *todo_item.js*       | _TodoItem code for a checkbox and a title_
 **** *controllers/*
-***** *todos.js* - _Todos.todosController, an SC.ArrayController to hold todo items_
-***** *completed_todos.js* - _Todos.completedTodosController, another SC.ArrayController_
+***** *todos.js*           | _Todos.todosController, an SC.ArrayController to hold todo items_
+***** *completed_todos.js* | _Todos.completedTodosController, another SC.ArrayController_
 **** *models/*
-***** *todo.js* - _Todos.Todo, the definition of the Todo SC.Record type for the app_
-**** *en/* - _An English language data directory_
-***** *strings.js* - _Definitions of user interface words in English_
+***** *todo.js*            | _Todos.Todo, the definition of the Todo SC.Record type for the app_
+**** *en/*                 | _An English language data directory_
+***** *strings.js*         | _Definitions of user interface words in English_
 ****** *fixtures/* 
-******* *todo.js* - _Fixtures data (for testing the app without hooking to a database_
+******* *todo.js*          | _Fixtures data (for testing the app without hooking to a database_
 
-You see that SproutCore is a powerful system, challenging to master. We'll take it one step at a time to incrementally build and app.
+You see that SproutCore is a powerful system, challenging to master. We'll take it one step at a time.
 
-Make a Buildfile in the project root directory (../somewhere/learning_sc/). Add just one line and save it:
+You should now be in the ~/somewhere/learning_sc directory, the project root.
+
+Add a Buildfile, which has just one line:
 
     config :todos, :required => :sproutcore
 
-This is Ruby syntax, if you've never seen it. You don't have to know Ruby to do SproutCore -- when you edit this Buildfile, you can just follow the simple pattern and plenty of online examples. All this one line does is set the sproutcore framework reference as a configuration dependency for todos. As you work on more complicated apps, you might have other javascript frameworks or special components to require like this. Of course there are many more options that could be set in the Buildfile, but those are for later.
+This is Ruby syntax, if you've never seen it. You don't have to know Ruby to do SproutCore development -- it is easy to follow the simple pattern, without having to look up the syntax. This line sets the sproutcore framework reference (:sproutcore) as a configuration dependency for todos. As you work on more complicated apps, you might have other javascript frameworks or special components to require like this. Of course there are many more options that could be set in the Buildfile, but those are for later.
 
-Next, we need an apps directory in ../somewhere/learning_sc/, and in that, a todos directory for our app:
+Next, we need an apps directory in ~/somewhere/learning_sc/, and in there, a todos directory for our app:
 
 <shell>
+$ pwd 
+    ~/somewhere/learning_sc/
 $ mkdir apps
 $ cd apps
 $ mkdir todos
 $ cd todos
 </shell>
 
-We will next add the .js files in the root todos directory. These files will contain just a wee bit of code. The files we will add here are:
+We will next add the .js files in the todos directory. Add these files:
 
-  core.js, main.js, states.js, and theme.js
+|_. theme.js |_. core.js |_. main.js |_. states.js |
 
-Add theme.js with this theme definition code:
 
-<javascript filename="in apps/todos/core.js">
+<javascript filename="in apps/todos/theme.js">
 // ==========================================================================
 // Project:   Todos
 // Copyright: @2012 My Company, Inc.
@@ -170,8 +175,6 @@ SC.Theme.addTheme(Todos.Theme);
 // creates default to this theme unless otherwise specified.
 SC.defaultTheme = 'todos';
 </javascript>
-
-Add core.js with this content:
 
 <javascript filename="in apps/todos/core.js">
 // ==========================================================================
@@ -204,11 +207,9 @@ Todos = SC.Application.create(
 });
 </javascript>
 
-The code block in this file sets up Todos as an instance of SC.Application.
+The code in core.js sets up Todos as an instance of SC.Application.
 
 You see that for this todos app we create a data store from SC.Record.fixtures, which is a way to simulate a real database through reading data given in a fixtures javascript file, which we'll add in a later step. The storeType property is set to 'FromFixtures'.
-
-Add the following content in main.js: 
 
 <javascript filename="in apps/todos/main.js">
 // ==========================================================================
@@ -224,14 +225,12 @@ Todos.main = function main() {
 function main() { Todos.main(); }
 </javascript>
 
-You see that the only call in main() is to initialize the statechart, which will include high-level states of the Todos app.
-
-Add the following content to states.js:
+You see that the only call in main() is to initialize the statechart, which will contain the fundamental structure of the app.
 
 <javascript filename="in apps/todos/states.js">
 // ==========================================================================
 // Project:   Todos
-// Copyright: @2012 My Company, Inc.
+// Copyright: @201X My Company, Inc.
 // ==========================================================================
 /*globals Todos */
 
@@ -246,7 +245,7 @@ Todos.statechart = SC.Statechart.create({
     STARTING: SC.State.design({
       enterState: function() {
         if (Todos.get('storeType') === 'SomeBackendDatasource') {
-          this.gotoState('LOGIN');
+          this.gotoState('LOGGING_IN');
         } else if (Todos.get('storeType') === 'FromFixtures') {
           this.gotoState('LOADING_APP');
         }
@@ -257,9 +256,9 @@ Todos.statechart = SC.Statechart.create({
       }
     }),
 
-    // The LOGIN state is not used in todos. It is here for future reference.
+    // The LOGGING_IN state is not used in todos. It is here for future reference.
     //
-    LOGIN: SC.State.design({             
+    LOGGING_IN: SC.State.design({             
       initialSubstate: "SHOWING_LOGIN",
 
       SHOWING_LOGIN: SC.State.design({
@@ -320,16 +319,23 @@ Todos.statechart = SC.Statechart.create({
 });
 </javascript>
 
-The statechart has become a defining characteristic of a SproutCore app. The discrete states in a statechart and the transitions between them encourage a good app design. In the Todos app statechart, the initial state is STARTING, a not-so-imaginative name! When the statechart is initialized from Todos.main(), control will go to the STARTING state, specifically to its enterState() function, where there is a check for the storeType. We hard-coded storeType to be 'FromFixtures' in core.js, where the data store is set up. (Recall that using fixtures data is a way to simulate a connection to a real database). You see in the if else block that the gotoState() call moves control directly to the LOADING_APP state. If Todos were to be developed more, we could add login, authentication, and associated code, but this Todos app is kept as simple as possible for learning.
+The statechart is a defining characteristic of a SproutCore app. Discrete states in a statechart and the transitions between them allow a clean and simple design. In the Todos app statechart, the initial state is STARTING, a not-so-imaginative name! When the statechart is initialized from Todos.main(), control will go to the STARTING state, specifically to its enterState() function, where there is a check for the storeType. We set storeType to be 'FromFixtures' in core.js, where the data store is set up. (Recall that using fixtures data is a way to simulate a connection to a real database). You see in the if-else block of STARTING/enterState() that with storeType === 'FromFixtures', the gotoState() call moves control directly to the LOADING_APP state, not the LOGGING_IN state, which we won't use in the Todos app. There are different conventions for naming states. The style used here is proven, and the formatting makes the state names prominent.
   
-See comments in the code for each step in the LOADING_APP state's enterState() function. Here the mainPage view is shown in Step 1 and other app initialization steps are performed in Step 2 and Step 3.
+Find the LOADING_APP/enterState() function. Here the mainPage view is shown in Step 1 and other app initialization steps are performed in Step 2 and Step 3.
 
-We've done the high-level parts of the app. Now let's add the rest. The mainPage view, CSS files, a theme file, and a simple html page live in a directory called resources.  Make that directory now:
+We've done the high-level parts of the app. Now let's add the rest. The mainPage view, CSS files, a theme file, and an html page live in a directory called resources.  Make that directory now:
 
 <shell>
+$ pwd 
+    ~/somewhere/learning_sc/apps/todos/
 $ mkdir resources
 $ cd resources
 </shell> 
+
+Files to add in the apps/todos/resources directory are:
+
+|_. main_page.js |_. header.css |_. body.css |_. new_todo.css |_. todo_item.css |_. _theme.css |_. loading.rhtml |
+
 
 Add the following code to main_page.js:
 
@@ -348,75 +354,119 @@ Add the following code to loading.rhtml
 We are done with the resources directory, so move back up to the todos app root directory:
 
 <shell>
+$ pwd 
+    ~/somewhere/learning_sc/apps/todos/resources/
 $ cd ..
 </shell>
 
 Make a models directory:
 
 <shell>
+$ pwd 
+    ~/somewhere/learning_sc/apps/todos/
 $ mkdir models
 $ cd models
 </shell>
 
-The models directory contains one file, todos.js:
+The models directory will contain one file:
+
+|_. todos.js |
 
 Move up to the todos app root directory:
 
 <shell>
-$ cs ..
+$ pwd 
+    ~/somewhere/learning_sc/apps/todos/models
+$ cd ..
 </shell>
 
 Make a controllers directory:
 
 <shell>
+$ pwd 
+    ~/somewhere/learning_sc/apps/todos/
 $ mkdir controllers
 $ cd controllers
 </shell>
 
-The controllers directory contains two files, todos.js and completed_todos.js:
+The controllers directory will contain two files: 
+
+|_. todos.js |_. completed_todos.js |
 
 Move up to the todos app root directory:
 
 <shell>
+$ pwd 
+    ~/somewhere/learning_sc/apps/todos/controllers/
 $ cs ..
 </shell>
 
 Make a views directory:
 
 <shell>
+$ pwd 
+    ~/somewhere/learning_sc/apps/todos/
 $ mkdir views
 $ cd views
 </shell>
 
-Add todo_item.js:
+The controllers directory will contain one file: 
+
+|_. todo_item.js |
 
 Move up to the todos app root directory:
 
 <shell>
-$ cs ..
+$ pwd 
+    ~/somewhere/learning_sc/apps/todos/views/
+$ cd ..
 </shell>
 
 Make an en directory:
 
 <shell>
+$ pwd 
+    ~/somewhere/learning_sc/apps/todos/
 $ mkdir en
 $ cd en
 </shell>
+
+The en directory will contain one file: 
+
+|_. strings.js |
 
 Add a strings.js file:
 
 While still in the en directory, make a fixtures directory:
 
 <shell>
+$ pwd 
+    ~/somewhere/learning_sc/apps/todos/en/
 $ mkdir fixtures
 $ cd fixtures
 </shell>
 
-And in the fixtures directory, add a todo.js file:
+The fixtures directory will contain one file: 
 
-Now we can run the app...
+|_. todo.js |
 
+Now we can run the app, which we should do from the project root directory, where the Buildfile lives:
 
+<shell>
+$ pwd 
+    ~/somewhere/learning_sc/apps/todos/en/fixtures
+$ cd ../../../..
+</shell>
+
+And run it!
+
+<shell>
+$ pwd 
+    ~/somewhere/learning_sc/
+$ sc-server
+</shell>
+
+Visit http://localhost:4020/ in your favorite modern browser and you should see a list of apps, including Todos. 
 
 
 
@@ -426,4 +476,4 @@ Now we can run the app...
 * April 11, 2011: consistently use view classes and extend, update to reflect better Handlebars integration by "Yehuda Katz":credits.html#wycats and "Tom Dale":credits.html#tomdale
 * May 6, 2011: clarifications, minor inconsistency fixes, updated CSS for older browsers, plus new mobile section by "Tyler Keating":credits.html#publickeating
 * May 9, 2011: update for recent changes in SproutCore 1.6 by "Tom Dale":credits.html#tomdale and "Yehuda Katz":credits.html#wycats
-* February 27, 2012: rewrite for SproutCore 1.8 by the 1.8 release sprint team, including the following who worked on this task: "Tim Evans":credits.html#tce, "Jeff Pittman":credits.html#geojeff, and others
+* February 27, 2012: rewrite for SproutCore 1.8 by the 1.8 release sprint team, including the following who worked on this task: "Tim Evans":credits.html#tce, "Jeff Pittman":credits.html#geojeff, and others [TODO] Add 'em!
