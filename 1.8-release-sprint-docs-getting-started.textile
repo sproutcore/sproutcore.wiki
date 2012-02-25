@@ -32,7 +32,7 @@ h3. Following Along
 
 You will benefit from carefully following the instructions in this guide, to create directories, to type in code (or to copy and paste it), because it will register in your mind more solidly. However, you can access the finished source code for this application on "Github":https://github.com/sproutcore/Todos-Example/. To see it in action, click "here":http://github/sproutcore/sproutcore. [TODO] need a demo app url [ATTN: tce]
 
-There is also a screencast available on "Vimeo":http://vimeo.com. [TODO] [ATTN: geojeff, who will use ScreenFlow to make a new one]
+There is a screencast available on "Vimeo":http://vimeo.com. [TODO] [ATTN: geojeff, who will use ScreenFlow to make a new one]
 
 h3. Installing SproutCore
 
@@ -73,7 +73,7 @@ The first app we will make is called Todos. This will be the directory structure
 **** *views/*
 ***** *todo_item.js*
 **** *controllers/*
-***** *todo.js*
+***** *todos.js*
 ***** *completed_todos.js*
 **** *models/*
 ***** *todo.js*
@@ -312,9 +312,19 @@ Todos.statechart = SC.Statechart.create({
 });
 </javascript>
 
-The statechart is a defining characteristic of a SproutCore app. Discrete states in a statechart and the transitions between them allow a clean and simple design. In the Todos app statechart, the initial state is STARTING, a not-so-imaginative name! When the statechart is initialized from Todos.main(), control will go to the STARTING state, specifically to its enterState() function, where there is a check for the storeType. We set storeType to be 'FromFixtures' in core.js, where the data store is set up. (Recall that using fixtures data is a way to simulate a connection to a real database). You see in the if-else block of STARTING/enterState() that with storeType === 'FromFixtures', the gotoState() call moves control directly to the LOADING_APP state, not the LOGGING_IN state, which we won't use in the Todos app. There are different conventions for naming states. The style used here is proven, and the formatting makes the state names prominent.
+The statechart is a defining characteristic of a SproutCore app. Discrete states in a statechart and the transitions between them allow a clean and simple design. In the Todos app statechart, the initial state is STARTING, a not-so-imaginative name! 
+
+STARTING State
+
+When the statechart is initialized from Todos.main(), program control will go to the STARTING state, specifically to its enterState() function, where there is a check for the storeType. storeType was set to be 'FromFixtures' in core.js, where the data store is instantiated. (Recall that using fixtures data as the data store is a way to simulate a connection to a real database). You see in the if-else block of STARTING/enterState() that with storeType === 'FromFixtures', the gotoState() call moves control directly to the LOADING_APP state, not the LOGGING_IN state, which we won't use in the Todos app. There are different conventions for naming states. The style used here is proven, and the formatting makes the state names prominent.
   
-Find the LOADING_APP/enterState() function. Here the mainPage view is shown in Step 1 and other app initialization steps are performed in Step 2 and Step 3.
+LOADING_APP State
+
+Find the LOADING_APP/enterState() function, where the comments mark three steps:
+
+* *Step 1*: Append the mainPage view. This will show it.
+* *Step 2*: Set the content property of the todosController, an SC.ArrayController that holds the main data. Recall that the store was initialized from fixtures. We are now loading data from that store and setting it into the todos array controller. In a SproutCore app, the wiring diagram provided by javascript code to set up bindings between views and controllers and the statechart makes the action happen. Simply by setting content of the todosController, because it is wired to the todo item list view by a binding, the initial todos data loaded from the store (and behind that, from fixtures) will show automatically. If this Todos app were to be used in a real-world setting, you would simply need to set the store up to pull from a REST datasource on the web instead of from static fixtures data.
+* *Step 3*: Place keyboard focus on the new todos item text field, so there is a blinking cursor cueing the user to type a todo.
 
 We've done the high-level parts of the app. Now let's add the rest. The mainPage view, CSS files, a theme file, and an html page live in a directory called resources.  Make that directory now:
 
@@ -330,19 +340,202 @@ Files to add in the apps/todos/resources directory are:
 |_. main_page.js |_. header.css |_. body.css |_. new_todo.css |_. todo_item.css |_. _theme.css |_. loading.rhtml |
 
 
-Add the following code to main_page.js:
+<javascript filename="in apps/todos/resources/main_page.js">
+// ==========================================================================
+// Project:   Todos - mainPage
+// Copyright: @2012 My Company, Inc.
+// ==========================================================================
+/*globals Todos */
+require('views/todo_item');
 
-Add the following code to header.css:
+// This page describes the main user interface for your application.  
+Todos.mainPage = SC.Page.design({
 
-Add the following code to body.css:
+  // The main pane is made visible on screen as soon as your app is loaded.
+  // Add childViews to this pane for views to display immediately on page 
+  // load.
+  mainPane: SC.MainPane.design({
+    childViews: ['header', 'newTodoField', 'todosList', 'footer'],
 
-Add the following code to new_todo.css:
+    header: SC.ToolbarView.design({
+      layout: { centerX: 0, width: 500, top: 0, height: 36 },
 
-Add the following code to todo_item.css:
+      childViews: ['title', 'completeAll'],
 
-Add the following code to _theme.css
+      completeAll: SC.CheckboxView.design(SC.AutoResize, {
+        autoResizePadding: { width: 47 },
+        localize: YES,
+        title: '_Mark all as done',
+        valueBinding: 'Todos.completedTodosController.areAllCompleted'
+      }),
 
-Add the following code to loading.rhtml
+      title: SC.LabelView.design({
+        layout: { left: 0, right: 0, top: 0, bottom: 0 },
+
+        totalTodoBinding: SC.Binding.oneWay('Todos.todoController.length'),
+        completedTodosBinding: SC.Binding.oneWay('Todos.completedTodosController.length'),
+
+        value: function () {
+          var leftTodo = this.get('totalTodo') - this.get('completedTodos');
+          return 'Todos (%@)'.loc(leftTodo);
+        }.property('totalTodo', 'completedTodos').cacheable()
+      })
+    }),
+
+    newTodoField: SC.View.design({
+      classNames: ['new-todo'],
+      layout: { centerX: 0, width: 500, top: 36, height: 36 },
+      childViews: ['field', 'submit'],
+
+      field: SC.TextFieldView.design({
+        localize: YES,
+        hint: '_What needs to be done?'
+      }),
+
+      submit: SC.ButtonView.design(SC.AutoResize, {
+        controlSize: SC.HUGE_CONTROL_SIZE,
+        layout: { right: 12, height: 30, centerY: 0, zIndex: 100 },
+        localize: YES,
+        title: '_Add',
+        target: 'Todos.todoController',
+        action: 'addTodo',
+        valueBinding: '.parentView.field.value',
+        isDefaultBinding: '.parentView.field*focused'
+      })
+    }),
+    
+    todosList: SC.ScrollView.design({
+      layout: { centerX: 0, width: 500, top: 72, bottom: 36 },
+      contentView: SC.ListView.design({
+        contentBinding: SC.Binding.oneWay('Todos.todoController'),
+        rowHeight: 36,
+        exampleView: Todos.TodoItemView
+      })
+    }),
+
+    footer: SC.ToolbarView.design({
+      layout: { centerX: 0, width: 500, bottom: 0, height: 36 },
+
+      childViews: ['clearCompletedTodos'],
+      clearCompletedTodos: SC.ButtonView.design(SC.AutoResize, {
+        controlSize: SC.HUGE_CONTROL_SIZE,
+        layout: { left: 14, height: 30, centerY: 0 },
+        isEnabledBinding: SC.Binding.oneWay('Todos.completedTodosController.length').bool(),
+        localize: YES,
+        title: '_Clear completed todos',
+        target: 'Todos.completedTodosController',
+        action: 'clearCompletedTodos'
+      })
+    })
+  })
+
+});
+</javascript>
+
+<css filename="in apps/todos/resources/header.css">
+$theme.toolbar {
+  .checkbox {
+    .button {
+      left: 13px;
+      top: 50%;
+      margin-top: -8px;
+    }
+
+    .label {
+      left: 47px;
+      line-height: 36px;
+    }
+  }
+
+  .sc-label-view {
+    text-align: right;
+    line-height: 36px;
+    font-weight: bold;
+    font-size: 18px;
+    padding-right: 12px;
+  }
+}
+</css>
+
+<css filename="in apps/todos/resources/body.css">
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizelegibility;
+}
+
+.sc-pane {
+  -webkit-transform: none;
+}
+</css>
+
+<css filename="in apps/todos/resources/new_todo.css">
+$theme.new-todo {
+  background-color: #FFF;
+}
+
+$theme.sc-text-field-view {
+  background-color: transparent;
+  font-size: 14px;
+
+  .padding {
+    left: 14px;
+  }
+}
+</css>
+
+<css filename="in apps/todos/resources/todo_item.css">
+$theme.todo-item {
+  .button {
+    left: 13px;
+    top: 50%;
+    margin-top: -8px;
+  }
+
+  .label {
+    left: 47px;
+    line-height: 36px;
+  }
+
+  &.sel {
+    background-color: white;
+    color: #AAA;
+    text-decoration: line-through;
+  }
+}
+</css>
+
+<css filename="in apps/todos/resources/_theme.css">
+/*
+  This defines the global $theme variable for use inside your CSS.
+  The $theme variable holds the CSS class names for your theme.
+  
+  You can then theme your app by using CSS like this:
+
+      $theme.button {
+        color: blue;
+        @include slices('white-button.png', $left: 3, $right: 3);
+      }
+  
+  Any _theme.css file is prepended to all files inside its directory,
+  and any subdirectories that don't define their own _theme.css file.
+  
+  This allows you to give different directories different values for
+  $theme if you wish.
+*/
+$theme: '.ace.todos';
+</css>
+
+<html filename="in apps/todos/resources/loading.rhtml">
+<% content_for :loading do %>
+<% # Any HTML in this file will be visible on screen while your page loads
+   # its application JavaScript.  SproutCore applications are optimized for 
+   # caching and startup very fast, so your users will often only see this 
+   # content for a brief moment on their first app load, if at all.
+%>
+<p class="loading">Loading...<p>
+
+<% end %>
+</html>
 
 We are done with the resources directory, so move back up to the todos app root directory:
 
@@ -365,6 +558,25 @@ The models directory will contain one file:
 
 |_. todos.js |
 
+<javascript filename="in apps/todos/models/todos.js">
+require('core');
+
+// A simple SproutCore model that describes
+// the semantics of something that needs to be done.
+Todos.Todo = SC.Record.extend({
+
+  // When was this Todo created?
+  timestamp: SC.Record.attr(SC.DateTime),
+
+  // Is the Todo item completed?
+  isCompleted: SC.Record.attr(Boolean),
+
+  // What is it that needs to be done?
+  title: SC.Record.attr(String)
+
+});
+</javascript>
+
 Move up to the todos app root directory:
 
 <shell>
@@ -386,12 +598,55 @@ The controllers directory will contain two files:
 
 |_. todos.js |_. completed_todos.js |
 
+<javascript filename="in apps/todos/controllers/todos.js">
+require('core');
+
+// A controller that will provide a list of all of the todos.
+Todos.todosController = SC.ArrayController.create({
+  addTodo: function (view) {
+    var todo = (view.get('value') || '').trim();
+    if (todo !== '') {
+      Todos.store.createRecord(Todos.Todo, {
+        title: todo,
+        timestamp: SC.DateTime.create()
+      });
+      view.set('value', '');
+    }
+  }
+});
+</javascript>
+
+<javascript filename="in apps/todos/controllers/completed_todos.js">
+require('controllers/todo');
+
+// The todo manager is a list of all todo items that have `isCompleted` set to `YES`.
+Todos.completedTodosController = SC.ArrayController.create({
+
+  // The total number of Todos
+  totalTodosBinding: SC.Binding.oneWay('Todos.todoController.length'),
+
+  // Whether all items in the Todo list are completed
+  areAllCompleted: function (k, v) {
+    if (v !== undefined) {
+      Todos.todoController.setEach('isCompleted', v);
+    }
+    return this.get('length') === this.get('totalTodos');
+  }.property('length', 'totalTodos').cacheable(),
+
+  // Destroys all todo items that are completed
+  clearCompletedTodos: function () {
+    this.invoke('destroy');
+  }
+
+});
+</javascript>
+
 Move up to the todos app root directory:
 
 <shell>
 $ pwd 
     ~/somewhere/learning_sc/apps/todos/controllers/
-$ cs ..
+$ cd ..
 </shell>
 
 Make a views directory:
@@ -403,9 +658,21 @@ $ mkdir views
 $ cd views
 </shell>
 
-The controllers directory will contain one file: 
+The views directory will contain one file: 
 
 |_. todo_item.js |
+
+<javascript filename="in apps/todos/views/todo_item.js">
+Todos.TodoItemView = SC.CheckboxView.design({
+  // The CSS class names to apply to this view
+  classNames: ['todo-item'],
+
+  valueBinding: '.content.isCompleted',
+
+  titleBinding: SC.Binding.oneWay('.content.title')
+
+});
+</javascript>
 
 Move up to the todos app root directory:
 
@@ -428,7 +695,27 @@ The en directory will contain one file:
 
 |_. strings.js |
 
-Add a strings.js file:
+<javascript filename="in apps/todos/en/strings.js">
+// ==========================================================================
+// Project:   Todos Strings
+// Copyright: ©2011 SproutCore
+// ==========================================================================
+/*globals Todos */
+
+// Place strings you want to localize here.  In your app, use the key and
+// localize it using "key string".loc().  HINT: For your key names, use the
+// english string with an underscore in front.  This way you can still see
+// how your UI will look and you'll notice right away when something needs a
+// localized string added to this file!
+//
+SC.stringsFor('en', {
+  '_Mark all as done': 'Mark all as done',
+  '_Todos (%@)': 'Todos (%@)',
+  '_Clear completed todos': 'Clear completed Todos',
+  '_Add': 'Add',
+  '_What needs to be done?': 'What needs to be done?'
+});
+</javascript>
 
 While still in the en directory, make a fixtures directory:
 
@@ -442,6 +729,18 @@ $ cd fixtures
 The fixtures directory will contain one file: 
 
 |_. todo.js |
+
+<javascript filename="in apps/todos/en/fixtures/todo.js">
+require('models/todo');
+
+Todos.Todo.FIXTURES = [
+ {
+   guid: 0,
+   isCompleted: YES,
+   title: 'Finish Todo app'
+ }
+];
+</javascript>
 
 Now we can run the app, which we should do from the project root directory, where the Buildfile lives:
 
