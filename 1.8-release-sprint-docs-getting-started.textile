@@ -21,7 +21,7 @@ New getting_started textile content (Copy from here down, and paste into a .text
 
 h2. Getting Started
 
-In this guide, you will create a simple SproutCore "to-do" app called Todos, learning the following concepts:
+In this guide, you will create a simple SproutCore "to-do" app called Todos, learning the following:
 
 * how to install SproutCore,
 * how to run the local SproutCore system and view apps in a browser locally for development,
