@@ -51,7 +51,13 @@ $ cd learning_sc
 
 Now you have a learning_sc project directory, ~/somewhere/sproutcore/learning_sc. We will build several SproutCore apps in this project space, directory-by-directory and file-by-file.
 
-The first app we will make is called Todos. This will be the directory structure for the Todos app:
+The first app we will make is called Todos. Here is a screen capture of the completed application: [TODO] need screen capture image here.
+
+The Todos app looks simple. It has toolbars at the top and bottom. It has a text field near the top, where a user types in a new todo. It has a list of already added todos. Even such a simple-looking app like this involves the use of clever programming.
+
+We can describe these clever aspects, generally, as the "system of connections" or, in the manner an electrician would use, as the "wiring diagram." SproutCore apps have _bindings_ between properties of various components of the user interface and those of underlying machinery. You see the components of the user interface: checkboxes, buttons, text fields, list views, etc. We'll be looking at the underlying machinery. SproutCore apps have another type of intelligence: they have _states_ that divide the action. We'll cover bindings and states as we come to them. Register those italicized words as centrally important.
+
+This will be the directory structure for the Todos app:
 
 * *learning_sc/* - The project directory, for holding several apps.
 ** *Buildfile*
@@ -431,6 +437,19 @@ Todos.mainPage = SC.Page.design({
 
 });
 </javascript>
+
+There are four parts to the Todos mainPage view: a header and footer, and between them are a newTodoField and a todosList. A user types a new todo in the newTodoField, and when they click the submit button, labeled 'Add', the new todo is added by means of the todosController's addTodo() function. The new todo will, in turn, show up in the todosList. How does this happen? Look at the lines that have Binding in the property names. When you write user interface element code, you "wire up" these connections with such binding instructions. 
+
+header
+
+The header view is an SC.ToolbarView with two child views: a completeAll checkbox view and a title view. The valueBinding property is set to an allAreCompleted() function in the completedTodosController, which holds a subset of todos, only those that have been marked as completed via their individual checkboxes. This is a two-way binding. If the user clicks the completeAll checkbox in the top toolbar. 
+
+newTodoField
+
+The submit button has two properties that are bound to the associated text field. The valueBinding property is bound to field.value, which of course is the text the user typed. Note the use of .parentView in the valueBinding definition. In this context, parentView refers to the newTodoField view, which has the field and submit child views. The isDefaultBinding property works in similar fashion, but you note an asterisk in front of a reference to 'focused', which is one of the boolean properties available for a text field. The asterisk is a convention that means what an asterisk often means -- if the text field has any type of focus at all, keyboard or mouse, then 'focused' will be true.
+ 
+todosList
+
 
 <css filename="in apps/todos/resources/header.css">
 $theme.toolbar {
