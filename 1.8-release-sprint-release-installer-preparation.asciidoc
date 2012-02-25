@@ -1,0 +1,22 @@
+Mac OS X installer...
+
+To create the installer, you need to have a few things installed first.
+
+-Universal Binary of Ruby [https://github.com/wagenet/packager/wiki/Ruby-Universal-Binary-Installation]
+
+-packager gem (gem install packager)
+
+
+Once those dependencies are met, you can generate a new build of Sproutcore using rake.
+
+Inside the Abbot repo run the following...
+
+$ vi VERSION.yml            // Update to 1.8.0
+
+$ rake release:prepare      // Updates the changelog and sproutcore framework
+
+$ rake release:deploy       // Pushes gemfiles to Ruby Gems
+
+$ rake pkg                  // Generates Install Package
+
+
