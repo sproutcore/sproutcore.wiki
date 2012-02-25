@@ -61,7 +61,7 @@ The first app we will make is called Todos. This will be the directory structure
 **** *core.js*
 **** *main.js*
 **** *theme.js*
-**** *states.js*
+**** *statechart.js*
 **** *resources/*
 ***** *loading.rhtml*
 ***** *main_page.js*
@@ -92,7 +92,7 @@ Here is that directory structure again, with descriptions for each item:
 **** *core.js*             | _Todos app creation code_
 **** *main.js*             | _Adds a data store, and calls the Todos.mainPage view_
 **** *theme.js*            | _Adds a Todos.Theme based on the SproutCore Ace theme_
-**** *states.js*           | _Contains main app states and substates_
+**** *statechart.js*       | _Contains main app states and substates_
 **** *resources/*
 ***** *loading.rhtml*      | _A short html file to show when the app is loading_
 ***** *main_page.js*       | _The Todos.mainPage view_
@@ -136,13 +136,13 @@ $ cd todos
 
 We will next add the .js files in the todos directory. Add these files:
 
-|_. theme.js |_. core.js |_. main.js |_. states.js |
+|_. theme.js |_. core.js |_. main.js |_. statechart.js |
 
 
 <javascript filename="in apps/todos/theme.js">
 // ==========================================================================
 // Project:   Todos
-// Copyright: @2012 My Company, Inc.
+// Copyright: @201X My Company, Inc.
 // ==========================================================================
 /*globals Todos */
 
@@ -220,7 +220,7 @@ function main() { Todos.main(); }
 
 You see that the only call in main() is to initialize the statechart, which will contain the fundamental structure of the app.
 
-<javascript filename="in apps/todos/states.js">
+<javascript filename="in apps/todos/statechart.js">
 // ==========================================================================
 // Project:   Todos
 // Copyright: @201X My Company, Inc.
@@ -343,7 +343,7 @@ Files to add in the apps/todos/resources directory are:
 <javascript filename="in apps/todos/resources/main_page.js">
 // ==========================================================================
 // Project:   Todos - mainPage
-// Copyright: @2012 My Company, Inc.
+// Copyright: @201X My Company, Inc.
 // ==========================================================================
 /*globals Todos */
 require('views/todo_item');
@@ -372,7 +372,7 @@ Todos.mainPage = SC.Page.design({
       title: SC.LabelView.design({
         layout: { left: 0, right: 0, top: 0, bottom: 0 },
 
-        totalTodoBinding: SC.Binding.oneWay('Todos.todoController.length'),
+        totalTodoBinding: SC.Binding.oneWay('Todos.todosController.length'),
         completedTodosBinding: SC.Binding.oneWay('Todos.completedTodosController.length'),
 
         value: function () {
@@ -397,7 +397,7 @@ Todos.mainPage = SC.Page.design({
         layout: { right: 12, height: 30, centerY: 0, zIndex: 100 },
         localize: YES,
         title: '_Add',
-        target: 'Todos.todoController',
+        target: 'Todos.todosController',
         action: 'addTodo',
         valueBinding: '.parentView.field.value',
         isDefaultBinding: '.parentView.field*focused'
@@ -407,7 +407,7 @@ Todos.mainPage = SC.Page.design({
     todosList: SC.ScrollView.design({
       layout: { centerX: 0, width: 500, top: 72, bottom: 36 },
       contentView: SC.ListView.design({
-        contentBinding: SC.Binding.oneWay('Todos.todoController'),
+        contentBinding: SC.Binding.oneWay('Todos.todosController'),
         rowHeight: 36,
         exampleView: Todos.TodoItemView
       })
@@ -623,12 +623,12 @@ require('controllers/todo');
 Todos.completedTodosController = SC.ArrayController.create({
 
   // The total number of Todos
-  totalTodosBinding: SC.Binding.oneWay('Todos.todoController.length'),
+  totalTodosBinding: SC.Binding.oneWay('Todos.todosController.length'),
 
   // Whether all items in the Todo list are completed
   areAllCompleted: function (k, v) {
     if (v !== undefined) {
-      Todos.todoController.setEach('isCompleted', v);
+      Todos.todosController.setEach('isCompleted', v);
     }
     return this.get('length') === this.get('totalTodos');
   }.property('length', 'totalTodos').cacheable(),
