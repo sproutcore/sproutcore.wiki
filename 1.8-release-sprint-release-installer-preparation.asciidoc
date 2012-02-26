@@ -1,3 +1,5 @@
+[geojeff] seze, I spoke with publickeating who said all systems go for you to make the installers whenever things are finalized for the release. He said that he knows someone who can do the Windows installer if you are missing something on your vm.
+
 Mac OS X installer...
 
 To create the installer, you need to have a few things installed first.
