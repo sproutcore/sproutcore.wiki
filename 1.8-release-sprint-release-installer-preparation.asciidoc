@@ -1,22 +1,22 @@
 [geojeff] seze, I spoke with publickeating who said all systems go for you to make the installers whenever things are finalized for the release. He said that he knows someone who can do the Windows installer if you are missing something on your vm. Here is our IRC conversation:
 
-  [12:03am] <geojeff> publickeating: did you have a chance to look at the installer notes? i am curious if you were planning to make installers? (sounds good to me)
+  - [12:03am] <geojeff> publickeating: did you have a chance to look at the installer notes? i am curious if you were planning to make installers? (sounds good to me)
 
-  [12:04am] <publickeating> I thought the notes looked good, do you know if anyone has looked at doing the same in Windows?
+  - [12:04am] <publickeating> I thought the notes looked good, do you know if anyone has looked at doing the same in Windows?
 
-  [12:04am] <publickeating> I don't care who makes the installer, whoever does can just add them to the website source
+  - [12:04am] <publickeating> I don't care who makes the installer, whoever does can just add them to the website source
 
-  [12:04am] <publickeating> and I can make sure that they are deployed
+  - [12:04am] <publickeating> and I can make sure that they are deployed
 
-  [12:05am] <geojeff> seze said he has a windows 7 vm, but there might be a holdup for him
+  - [12:05am] <geojeff> seze said he has a windows 7 vm, but there might be a holdup for him
 
-  [12:05am] <geojeff> ok, sounds like seze can do it -- he already made one and was able to install it on a virgin imac
+  - [12:05am] <geojeff> ok, sounds like seze can do it -- he already made one and was able to install it on a virgin imac
 
-  [12:05am] <geojeff> it installed ruby 1.9 he said
+  - [12:05am] <geojeff> it installed ruby 1.9 he said
 
-  [12:05am] <geojeff> 1.9.2 i think
+  - [12:05am] <geojeff> 1.9.2 i think
 
-  [12:06am] <publickeating> Excellent.  I have a VM too, but also know someone that could probably build the Win installer on native Windows for us
+  - [12:06am] <publickeating> Excellent.  I have a VM too, but also know someone that could probably build the Win installer on native Windows for us
 
 Mac OS X installer...
 
