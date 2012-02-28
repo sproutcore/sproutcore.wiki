@@ -23,6 +23,8 @@ Tested on the following:
 * Chrome 17.0.963.56 m on Windows 7 - Fails as described above
 * IE 9.0.8112 on Windows 7 - WORKS!
 
+[tce] Are these reproducible on master?
+
 
 ***
 [rad] Regarding debugging sproutcore apps using the javascript console.
