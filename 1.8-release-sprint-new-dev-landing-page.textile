@@ -24,6 +24,7 @@ Tested on the following:
 * IE 9.0.8112 on Windows 7 - WORKS!
 
 [tce] Are these bugs being tested against master?
+Also, @rad, when the button becomes blue, it's because it's the default responder, not because it's enabled. The button is actually always enabled.
 
 
 ***
