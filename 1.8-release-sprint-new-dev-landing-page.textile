@@ -1,0 +1,22 @@
+Per the most recent core team meeting, the presentation of views is being changed during the sprint to emphasize traditional views and present templates as an alternative, not to pooh-pooh one vs. the other, but to focus on the traditional SproutCore treatment first in the intro section.
+
+Here is the new todos app: https://github.com/geojeff/todos
+
+Here is the new getting_started landing page: https://github.com/geojeff/sproutguides/blob/getting_started_new_todos/source/getting_started.textile
+
+Don't forget to check the code samples by running them.
+
+[rad] Todos app has unexpected behavior when focus is redirected from text input box.
+* Load Todos app
+* Type a task, click anywhere in the page. Click on text input box. Focus goes back to text input box.
+* Type a task, press enter/return. Works.
+* Type a task, click Add button. Works.
+* Leave text input box blank. Click anywhere in the page. Add button becomes disabled (grey). Text input box cannot be clicked and get focus. This goes for about 30 seconds before the text input box gains focus and the Add button becomes enabled (blue).
+
+Tested on the following:
+Safari 5.1.2 on OS X 10.7 - Fails as described above
+Firefox 8.0.1 on OS X 10.7 - Fails as described above
+Firefox 10.0.2 on Windows 7 - Fails as described above
+Chrome 17.0.963.56 on OS X 10.7 - Fails as described above
+Chrome 17.0.963.56 m on Windows 7 - Fails as described above
+IE 9.0.8112 on Windows 7 - WORKS. Does not behave as described above.
