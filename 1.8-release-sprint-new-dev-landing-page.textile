@@ -6,6 +6,8 @@ Here is the new getting_started landing page: https://github.com/geojeff/sproutg
 
 Don't forget to check the code samples by running them.
 
+
+***
 [rad] Todos app has unexpected behavior when focus is redirected from text input box.
 * Load Todos app
 * Type a task, click anywhere in the page. Click on text input box. Focus goes back to text input box.
@@ -14,9 +16,28 @@ Don't forget to check the code samples by running them.
 * Leave text input box blank. Click anywhere in the page. Add button becomes disabled (grey). Text input box cannot be clicked and get focus. This goes for about 30 seconds before the text input box gains focus and the Add button becomes enabled (blue).
 
 Tested on the following:
-Safari 5.1.2 on OS X 10.7 - Fails as described above
-Firefox 8.0.1 on OS X 10.7 - Fails as described above
-Firefox 10.0.2 on Windows 7 - Fails as described above
-Chrome 17.0.963.56 on OS X 10.7 - Fails as described above
-Chrome 17.0.963.56 m on Windows 7 - Fails as described above
-IE 9.0.8112 on Windows 7 - WORKS. Does not behave as described above.
+* Safari 5.1.2 on OS X 10.7 - Fails as described above
+* Firefox 8.0.1 on OS X 10.7 - Fails as described above
+* Firefox 10.0.2 on Windows 7 - Fails as described above
+* Chrome 17.0.963.56 on OS X 10.7 - Fails as described above
+* Chrome 17.0.963.56 m on Windows 7 - Fails as described above
+* IE 9.0.8112 on Windows 7 - WORKS!
+
+
+***
+[rad] Regarding debugging sproutcore apps using the javascript console.
+I followed the new_todos tutorial, but I made a typo. In resources/main_page.js, I mistyped "SC.AutoReisze". This naturally resulted in a blank browser window and errors:
+
+Safari
+<pre><code>SC.Object.extend expects a non-null value.  Did you forget to 'sc_require' something?  Or were you passing a Protocol to extend() as if it were a mixin?
+TypeError: 'undefined' is not an object (evaluating 'Todos.getPath( 'mainPage.mainPane' ).append') -- showing_app.js:3
+</code></pre>
+Firefox
+<pre><code>uncaught exception: SC.Object.extend expects a non-null value. Did you forget to 'sc_require' something? Or were you passing a Protocol to extend() as if it were a mixing?
+Todos.getPath("mainPage.mainPane") is undefined -- showing_app.js:3
+</code></pre>
+Chrome
+<pre><code>Uncaught SC.Object.extend expects a non-null value.  Did you forget to 'sc_require' something?  Or were you passing a Protocol to extend() as if it were a mixin?
+Uncaught TypeError: Cannot call method 'append' of undefined -- showing_app.js:3
+</code></pre>
+It may be expected of a Javascript programmer, but it might be good to point out early on in the tutorial that the errors the console lists might not directly reflect the problem in the code. In my case, the mainPage object was not properly instantiating thus the problem lay in resources/main_page.js. Knowing now that it was a typo, I half-expect an error stating that SC.AutoReisze is undefined, but I don't get that error.
