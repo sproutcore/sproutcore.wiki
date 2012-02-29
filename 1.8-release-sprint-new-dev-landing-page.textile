@@ -44,3 +44,10 @@ Chrome
 Uncaught TypeError: Cannot call method 'append' of undefined -- showing_app.js:3
 </code></pre>
 It may be expected of a Javascript programmer, but it might be good to point out early on in the tutorial that the errors the console lists might not directly reflect the problem in the code. In my case, the mainPage object was not properly instantiating thus the problem lay in resources/main_page.js. Knowing now that it was a typo, I half-expect an error stating that SC.AutoReisze is undefined, but I don't get that error.
+
+
+***
+[maheshm]
+I loved the comments provided in the code. It helps the beginners a lot. It would be great if there are more comments in main_page.js and in completed_todos.js (esp regarding the property)
+
+Code is working fine in FF 7.0.1 in Ubuntu 11+ except for that the textbox is not properly shown. Will try to fix it. 
