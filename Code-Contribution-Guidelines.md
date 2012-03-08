@@ -1,5 +1,3 @@
-Note: This is a draft document and may change significantly before being finalized!
-
 # Code Contribution Guidelines
 
 The following policy describes the standards that should be met for all code acceptance.  Adherence to the policy is strongly recommended, since the future costs of repairing sloppy work are greater than the upfront costs of preventing it.
@@ -35,3 +33,11 @@ When submitting a pull request, please ensure that the following criteria have b
 **5B. Have unit tests been included that reveal the bug?**
 
 > Each bug fix must include unit tests that fail without the fix and pass with the fix.  The reason is simple, a bug can re-appear in the future, but the likelihood of this is reduced if there is now a unit test that will flag this.  As well, the failing unit test is the easiest way for a Reviewer to understand the bug and therefore understand the proposed fix.
+
+<hr>
+
+**NOTE:** Only new code that applies cleanly against the master branch will be accepted.  An exception to this rule is that bug fixes against the previous minor release will also be accepted. 
+
+For example, if the release history was 1.9.1 (patch), 1.9.0 (minor), 1.8.3 (patch), 1.8.2 (patch), 1.8.1 (patch), 1.8.0 (minor), 1.6.0 (minor), ... then code intended for version 1.9.3 and bug fixes intended for version 1.8.4 would be accepted.
+
+The reason for this policy is that it is already a great deal to ask the core team, who are all volunteers, to properly maintain and review code in the latest version and we cannot afford to split their efforts across several different versions.  Furthermore, we have a proper deprecation policy now to ensure that developers should be able to advance to future versions without critical blockers.  Of course, anyone so inclined, is able to maintain their own fork of SproutCore at any release version.
