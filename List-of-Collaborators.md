@@ -15,12 +15,9 @@ If you have a pull request you need someone to review, feel free to contact any 
 
 ### Reviewers
 
-* etgryphon (Evin Grano)
 * FrozenCanuck (Michael Cohen)
 * geoffreyd (Geoffrey Donaldson)
-* juanpin (Juan Pinzon)
 * onkis (Mike Ball)
-* publickeating (Tyler Keating)
 
 ### Committers
 
@@ -33,25 +30,32 @@ If you have a pull request you need someone to review, feel free to contact any 
 
 ### Contributors
 
-* See the full list [here](https://github.com/sproutcore/sproutcore/contributors)
+* See the full list [here](https://github.com/sproutcore/sproutcore/contributors).
 
 ## Project: abbot
 
 ### Project Owners
 
-* charlesjolley (Charles Jolley) [Honorary]
+* etgryphon (Evin Grano)
 * juanpin (Juan Pinzon)
 * publickeating (Tyler Keating)
 
 ### Reviewers
 
-* juanpin (Juan Pinzon)
-* publickeating (Tyler Keating)
-
 ### Committers
-
-* Under review (Dec. 7th, 2011)
 
 ### Contributors
 
-* See the full list [here](https://github.com/sproutcore/abbot/contributors)
+* See the full list [here](https://github.com/sproutcore/abbot/contributors).
+
+## Project: guides
+
+### Project Owners
+
+* etgryphon (Evin Grano)
+* juanpin (Juan Pinzon)
+* publickeating (Tyler Keating)
+
+### Contributors
+
+* See the full list [here](https://github.com/sproutcore/guides/contributors).
