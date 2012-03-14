@@ -72,7 +72,7 @@ The Project Owner can appoint as many Reviewers as he or she feels is necessary 
 
 **How To Become A Reviewer**
 
-Reviewers are the people we entrust with the future of the repository.  It carries a great deal of responsibility to carefully collaborate with other reviewers to maintain code quality and future directions.  You will be expected to regularly participate in mailing list discussions and to respond to contributors who will be pinging you askin you to review their patches.
+Reviewers are the people we entrust with the future of the repository.  It carries a great deal of responsibility to carefully collaborate with other reviewers to maintain code quality and future directions.  You will be expected to regularly participate in mailing list discussions and to respond to contributors who will be asking you to review their patches.
 
 If you are ready for this commitment and you meet the acceptance criteria above, then just find another reviewer on the project and ask them to sponsor you.  They will need to ask the other reviewers to vote.  Approval from a majority of reviewers and the Project Owner is all that is required.
 
