@@ -18,6 +18,8 @@ If you have a pull request you need someone to review, feel free to contact any 
 * FrozenCanuck (Michael Cohen)
 * geoffreyd (Geoffrey Donaldson)
 * onkis (Mike Ball)
+* Tim Evans (tim-evans)
+* Wesley Workman (workmanw)
 
 ### Committers
 
@@ -25,8 +27,6 @@ If you have a pull request you need someone to review, feel free to contact any 
 * mauritslamers (Maurits Lamers)
 * mitchless (Mitch Oliver)
 * sevifives (Jason Dooley)
-* tim-evans (Tim Evans)
-* workmanw (Wesley Workman)
 
 ### Contributors
 
