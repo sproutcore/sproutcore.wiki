@@ -17,5 +17,5 @@ $ rake release:deploy       // Generates gemfiles, and optionally Pushes to Ruby
 $ rake pkg                  // Generates Install Package
 ```
 
-Additional notes:
+### Additional notes:
 In the .dmg image, there is a hidden folder called .background, in it is a PSD file and PNG file for the background used in the DMG.
