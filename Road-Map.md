@@ -21,14 +21,15 @@ The following is the current road map for SproutCore.  Each item on the road map
 * SC.HorizontalListView is a horizontal version of SC.ListView.
 * SC.FileView is a file upload view.
 
-## SproutCore 2.2 - iOS Style. 
+## SproutCore 2.2 - iOS Style.
+[This whole section should get its own work spec.]
 * SC.NavigationController
 * SC.NavigationView
 * SC.NavigationToolbar
 * SC.ViewController
 
 ## SproutCore 2.3 - Making Offline Easy.
-* ORM library for working with offline storage: WebSQL & IndexedDB.
+* ORM library for working with offline storage: WebSQL & IndexedDB, abstracted into one class IF feasible without too many tradeoffs.
 
 ## SproutCore 2.4 - Forms.
 * SC.Validator rewrite
@@ -38,3 +39,5 @@ The following is the current road map for SproutCore.  Each item on the road map
 * Guides
 * Website cleanup
 * Greenhouse
+
+[[General commentary] (https://github.com/sproutcore/sproutcore/issues/856)]
