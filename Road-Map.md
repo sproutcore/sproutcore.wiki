@@ -17,11 +17,12 @@ The following is the current road map for SproutCore.  Each item on the road map
 - remove render delegates
 
 ## SproutCore 2.1 - New Views.
+* Retina theme.
 * SC.TransitionView is an animated container view.
 * SC.HorizontalListView is a horizontal version of SC.ListView.
 * SC.FileView is a file upload view.
 
-## SproutCore 2.2 - iOS Style.
+## SproutCore 2.2 - iOS Style Views.
 [This whole section should get its own work spec.]
 * SC.NavigationController
 * SC.NavigationView
