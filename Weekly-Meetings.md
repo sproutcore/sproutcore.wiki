@@ -1,0 +1,50 @@
+# Hosting Weekly Meetings
+
+Meetings are held weekly on IRC (#sproutcore) at 15:00GMT.  To get 
+
+## Meeting Template
+
+The following is the template for running a meeting.
+
+### #startmeeting
+### #topic Today's agenda  
+
+Each meeting should start with the agenda.  The chair should simply paste the list of agenda items that were captured from last meeting and that came in via email over the week so that everyone can review the agenda before we start.  Each agenda should start with the same two topics: _Review of previous minutes_ and _Updates from the core team_ and end with _Topics for next week_.  For example,
+
+1. Review of previous minutes. 
+2. Updates from the core team.
+3. _insert new agenda item here_
+4. _insert new agenda item here_
+…  
+N. Topics for next week.
+
+Once the list is pasted, the chair starts the first topic and opens the floor for updates.
+
+### #topic Review of previous minutes
+
+The chair will ask each person with a previous action item to paste an update on their item.  The format should be,
+
+    #info Update - '_short title of action_': _the person's update on the action_.
+
+For example,
+
+    #info Update - 'Check out cost of alternate domain host': I checked their website and it seems to be more expensive.  No further action is required.
+
+If the item is incomplete, it should be re-actioned to the same or a new person until it is complete and can be taken off the agenda.
+
+### #topic Updates from the core team
+
+This standing topic is a chance for anybody working on the framework directly to share what they are doing so that everyone is aware.  For example, this may a good time for core developers to share some debugging they've done or some processes they've discovered.
+
+### #topic _insert agenda item here_
+…  
+### #topic Items for next week's meeting
+### #endmeeting
+
+## Housekeeping Guide
+
+- Only the chair is able to set the topic, start and end meetings.
+- Any member can add actions with #action.  The format should be:  
+    #action _nickname_ To _do some action_.  
+- Any member can provide information items with #info.  The format should be:  
+    #info _Some information_.  
