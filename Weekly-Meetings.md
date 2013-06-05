@@ -16,7 +16,8 @@ Each meeting should start with the agenda.  The chair should simply paste the li
 3. _insert new agenda item here_
 4. _insert new agenda item here_
 …  
-N. Topics for next week.
+N. Open discussion as time permits. 
+N+1. Topics for next week.  
 
 Once the list is pasted, the chair starts the first topic and opens the floor for updates.
 
