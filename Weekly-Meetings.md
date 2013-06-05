@@ -11,13 +11,13 @@ The following is the template for running a meeting.
 
 Each meeting should start with the agenda.  The chair should simply paste the list of agenda items that were captured from last meeting and that came in via email over the week so that everyone can review the agenda before we start.  Each agenda should start with the same two topics: _Review of previous minutes_ and _Updates from the core team_ and end with _Topics for next week_.  For example,
 
-1. Review of previous minutes. 
-2. Updates from the core team.
+1. Review of previous minutes 
+2. Updates from the core team
 3. _insert new agenda item here_
 4. _insert new agenda item here_
 …  
-N. Open discussion as time permits.  
-N+1. Topics for next week.  
+N. Open discussion as time permits  
+N+1. Items for next meeting  
 
 Once the list is pasted, the chair starts the first topic and opens the floor for updates.
 
@@ -39,7 +39,8 @@ This standing topic is a chance for anybody working on the framework directly to
 
 ### #topic _insert agenda item here_
 …  
-### #topic Items for next week's meeting
+### #topic Open discussion as time permits
+### #topic Items for next meeting
 ### #endmeeting
 
 ## Housekeeping Guide
