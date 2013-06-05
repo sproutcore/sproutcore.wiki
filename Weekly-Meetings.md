@@ -15,9 +15,8 @@ Each meeting should start with the agenda.  The chair should simply paste the li
 2. Updates from the core team
 3. _insert new agenda item here_
 4. _insert new agenda item here_
-…  
-N. Open discussion as time permits  
-N+1. Items for next meeting  
+5. Open discussion as time permits  
+6. Items for next meeting  
 
 Once the list is pasted, the chair starts the first topic and opens the floor for updates.
 
