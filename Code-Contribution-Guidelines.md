@@ -8,7 +8,7 @@ When submitting a pull request, please ensure that the following criteria have b
 
 **1. Does the code meet style and readability standards? Are the new functions properly documented with JsDoc?**
 
-> All functions should follow a standard style and have proper JsDoc tags (see the [Documentation Guide](https://github.com/sproutcore/sproutcore/wiki/Documentation-Guide)).  There is an easy way to verify this using Google's [Closure Linter](http://code.google.com/p/closure-linter/), which will check your code for real errors, possible errors as well as style and JsDoc adherence to the [Google JavaScript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml).  For simplicity sake, we will follow the same guidelines set out in Google's document, which have legitimate purposes and appear to be fairly standard amongst good JavaScript programming practices.
+> All code should follow a clean and well thought out style and include proper JsDoc tags (see the [Documentation Guide](https://github.com/sproutcore/sproutcore/wiki/Documentation-Guide)).  There is an easy way to verify your code using [JSHint](http://www.jshint.com), which will check your code for real errors, possible errors as well as style problems.  For simplicity sake, all new code will be formatted according to JSHint.
 
 **2. Is the new code properly documented inline?**
 
