@@ -15,6 +15,7 @@ If you have a pull request you need someone to review, feel free to contact any 
 
 ### Reviewers
 
+* dcporter (Dave Porter)
 * FrozenCanuck (Michael Cohen)
 * geoffreyd (Geoffrey Donaldson)
 * onkis (Mike Ball)
@@ -48,13 +49,18 @@ If you have a pull request you need someone to review, feel free to contact any 
 
 * See the full list [here](https://github.com/sproutcore/abbot/contributors).
 
-## Project: guides
+## Project: guides, docs, website
 
 ### Project Owners
 
 * etgryphon (Evin Grano)
 * juanpin (Juan Pinzon)
 * publickeating (Tyler Keating)
+* topherfangio (Topher Fangio)
+
+### Reviewers
+
+* geojeff (Jeff Pittman)
 
 ### Contributors
 
