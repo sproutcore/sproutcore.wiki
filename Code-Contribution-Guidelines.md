@@ -8,7 +8,7 @@ When submitting a pull request, please ensure that the following criteria have b
 
 **1. Does the code meet style and readability standards? Are the new functions properly documented with JsDoc?**
 
-> All code should follow a clean and well thought out style and include proper JsDoc tags (see the [Documentation Guide](https://github.com/sproutcore/sproutcore/wiki/Documentation-Guide)).  There is an easy way to verify your code using [JSHint](http://www.jshint.com), which will check your code for real errors, possible errors as well as style problems.  For simplicity sake, all new code will be formatted according to JSHint.
+> All code should follow a clean and well thought out style and include proper JsDoc tags (see the [Documentation Guide](https://github.com/sproutcore/sproutcore/wiki/Documentation-Guide)).  There is an easy way to verify your code using [JSHint](http://www.jshint.com), which will check your code for real errors, possible errors as well as style problems.  For simplicity sake, all code should be formatted according to JSHint's recommendations using the following three .jshintrc options: `indent: 2`, `trailing: true`, `white: true`.
 
 **2. Is the new code properly documented inline?**
 
