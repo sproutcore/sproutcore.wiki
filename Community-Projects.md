@@ -49,6 +49,11 @@ I am very well aware of the number of ideas here and that this entire system is 
 To finish my pitch with (I expect) the least popular proposal: I would suggest to put this project under a non-MIT license, preferably something GPL-like. I like the MIT license very much, most of the things I create are under the MIT license. For this project however I think that only with help from outside it is only possible to build the entirety of the project. I think a license which requires people to contribute will help achieving that.
 Secondly, I think that for the benefit of the community we should try to control how others might use our project. I would not like to see some company taking the idea and the source, building a huge online learning environment from it and then charging everyone a fortune to use it, without having to contribute massively to the community.
 
+## Interactive Tutorial
+**Presented by [mauritslamers](https://github.com/mauritslamers)**
+
+While discussing community workflow it occurred to me that we could upgrade one of our example todo apps to create a [Trello](http://trello.com) like tool which we could use to track efforts being done in the community projects. 
+
 # Discussion About the Presented Ideas
 
 During the [IRC meeting on 10/30/2013](http://sproutcore.weidestraat.nl/meetbot/sproutcore/2013/sproutcore.2013-10-30-15.02.html) we discussed some of the benefits and drawbacks of the ideas presented over the previous week via email. It was determined that everyone was in agreement that an app that presents some sort of learning/teaching platform is what we want, as each of the ideas presented was modular training plus an additional component (interactivity, app store component, social component).
