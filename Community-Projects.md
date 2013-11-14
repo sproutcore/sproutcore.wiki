@@ -50,7 +50,7 @@ To finish my pitch with (I expect) the least popular proposal: I would suggest t
 Secondly, I think that for the benefit of the community we should try to control how others might use our project. I would not like to see some company taking the idea and the source, building a huge online learning environment from it and then charging everyone a fortune to use it, without having to contribute massively to the community.
 
 ## Community Project Organizer
-**Presented by [mauritslamers](https://github.com/mauritslamers) and (dcporter)(https://github.com/dcporter)**
+**Presented by [mauritslamers](https://github.com/mauritslamers) and [dcporter](https://github.com/dcporter)**
 
 While discussing community workflow it occurred to us that we could upgrade one of our example todo apps to create a full-featured project organizer such as [Trello](http://trello.com), which we could use to track efforts being done in the community projects. 
 
