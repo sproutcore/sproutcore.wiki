@@ -49,10 +49,10 @@ I am very well aware of the number of ideas here and that this entire system is 
 To finish my pitch with (I expect) the least popular proposal: I would suggest to put this project under a non-MIT license, preferably something GPL-like. I like the MIT license very much, most of the things I create are under the MIT license. For this project however I think that only with help from outside it is only possible to build the entirety of the project. I think a license which requires people to contribute will help achieving that.
 Secondly, I think that for the benefit of the community we should try to control how others might use our project. I would not like to see some company taking the idea and the source, building a huge online learning environment from it and then charging everyone a fortune to use it, without having to contribute massively to the community.
 
-## Interactive Tutorial
-**Presented by [mauritslamers](https://github.com/mauritslamers)**
+## Community Project Organizer
+**Presented by [mauritslamers](https://github.com/mauritslamers) and (dcporter)(https://github.com/dcporter)**
 
-While discussing community workflow it occurred to me that we could upgrade one of our example todo apps to create a [Trello](http://trello.com) like tool which we could use to track efforts being done in the community projects. 
+While discussing community workflow it occurred to us that we could upgrade one of our example todo apps to create a full-featured project organizer such as [Trello](http://trello.com), which we could use to track efforts being done in the community projects. 
 
 # Discussion About the Presented Ideas
 
