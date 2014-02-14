@@ -14,3 +14,5 @@ Store - retrieveRecords calls for the same record type should be queued up and s
 States - consider removing ASYNC. It's a complicated API, which can mostly be replaced by an intermediate state. It does pause all routing and events, which solves a state machine theory problem, but only falsely: since we're in a browser, we can't actually pause (e.g.) routing via URL while in ASYNC.
 
 SC.Drag - Maybe just kill it and start from scratch. Definitely support something simpler as well.
+
+SC.Binding - Change up binding transforms to be more explicit about directionality (see issue #851 and related discussion). Possibly via two methods: transformFrom and transformTo?
