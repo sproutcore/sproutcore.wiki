@@ -13,6 +13,8 @@ SC.Drag - Maybe just kill it and start from scratch. Definitely support somethin
 
 SC.Binding - Change up binding transforms to be more explicit about directionality (see issue #851 and related discussion). Possibly via two methods: transformFrom and transformTo?
 
+SC.Timer - It's been suggested that this class's API is a bit odd. Now's the time to fix it.
+
 ### datastore framework
 Nested Store behavior - nested store should interact with data source, and auto-promote successfully saved records to the parent store. (see [here](https://github.com/sproutcore/sproutcore/pull/1000).)
 
