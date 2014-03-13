@@ -3,6 +3,9 @@ Switching to version 2.0 is going to give us the opportunity to fix things at th
 SC.Object.create
 The big lesson-learned from the ember transition was that allowing extend-in-create is a major source of slowdown in the framework. The key is to avoid all of the code required to add properties and bindings in .create(), instead only allowing the setting of raw properties and methods. What we currently have as "create" needs to turn into "extend then create". We may want to add a convenience method such as "createSingleton" to allow extend-and-create in one move (ember has 'createWithMixins').
 
+SC.ObjectController
+- Remove ability to set content an array and have it pretend it's the first object. This magic behavior adds complexity and cognitive overhead in order to save a few keystrokes.
+
 SC.ButtonView
 - less configurable, more subclasses.
 - Remove support for controlSize, which is a hack to support Ace's terrible fixed-button-height theme resources. OR automate the setting of the height somehow.
