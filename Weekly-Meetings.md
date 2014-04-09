@@ -20,6 +20,19 @@ Each meeting should start with the agenda.  The chair should simply paste the li
 
 Once the list is pasted, the chair starts the first topic and opens the floor for updates.
 
+**Example:**
+
+    #topic This Week's Agenda
+    #info Community Project Checkin
+    #info - Website, Build Tools, SC.TableView, New Guides, TodosMVC, Responsive Docs page, Community Learning app
+    #info Quick Decision Topics
+    #info - Open floor for any “hey let’s figure this small thing out right now” topics.
+    #info Notes from the Core
+    #info New Business & Open Discussion
+    #link http://sproutcore.weidestraat.nl/meetbot/sproutcore/2014/sproutcore.2014-04-02-15.08.html (last meetings minutes)
+
+_**Note:** You can pull the last meeting minutes link above from the reminder e-mail that goes out._
+
 ### #topic Review of previous minutes
 
 The chair will ask each person with a previous action item to paste an update on their item.  The format should be,
