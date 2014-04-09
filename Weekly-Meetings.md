@@ -9,20 +9,14 @@ The following is the template for running a meeting.
 ### #startmeeting
 ### #topic Today's agenda  
 
-Each meeting should start with the agenda.  The chair should simply paste the list of agenda items that were captured from last meeting and that came in via email over the week so that everyone can review the agenda before we start.  Each agenda should start with the same two topics: _Review of previous minutes_ and _Updates from the core team_ and end with _Topics for next week_.  For example,
-
-1. Review of previous minutes 
-2. Updates from the core team
-3. _insert new agenda item here_
-4. _insert new agenda item here_
-5. Open discussion as time permits  
-6. Items for next meeting  
+Each meeting should start with the agenda.  The chair should simply paste the list of agenda items that were captured from last meeting and that came in via email over the week so that everyone can review the agenda before we start.  Each agenda should start with a Review of Previous Minutes and should include a Notes from the Core topic.
 
 Once the list is pasted, the chair starts the first topic and opens the floor for updates.
 
 **Example:**
 
     #topic This Week's Agenda
+    #info Review of Previous Minutes
     #info Community Project Checkin
     #info - Website, Build Tools, SC.TableView, New Guides, TodosMVC, Responsive Docs page, Community Learning App
     #info Quick Decision Topics
@@ -35,7 +29,7 @@ Once the list is pasted, the chair starts the first topic and opens the floor fo
 
 _**Note:** You can pull the last meeting minutes link above from the reminder e-mail that goes out._
 
-### #topic Review of previous minutes
+### #topic Review of Previous Minutes
 
 The chair will ask each person with a previous action item to paste an update on their item.  The format should be,
 
@@ -46,6 +40,10 @@ For example,
     #info Update - 'Check out cost of alternate domain host': I checked their website and it seems to be more expensive.  No further action is required.
 
 If the item is incomplete, it should be re-actioned to the same or a new person until it is complete and can be taken off the agenda.
+
+### #topic Community Project Checkin
+
+There are quite a few community projects at the moment
 
 ### #topic Quick Decision Topics
 
