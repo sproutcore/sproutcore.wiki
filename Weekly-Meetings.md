@@ -24,11 +24,13 @@ Once the list is pasted, the chair starts the first topic and opens the floor fo
 
     #topic This Week's Agenda
     #info Community Project Checkin
-    #info - Website, Build Tools, SC.TableView, New Guides, TodosMVC, Responsive Docs page, Community Learning app
+    #info - Website, Build Tools, SC.TableView, New Guides, TodosMVC, Responsive Docs page, Community Learning App
     #info Quick Decision Topics
     #info - Open floor for any “hey let’s figure this small thing out right now” topics.
     #info Notes from the Core
     #info New Business & Open Discussion
+    #info - Please respond to the weekly meeting announcement e-mail to propose additions for next week.
+    #info Next Weeks Agenda
     #link http://sproutcore.weidestraat.nl/meetbot/sproutcore/2014/sproutcore.2014-04-02-15.08.html (last meetings minutes)
 
 _**Note:** You can pull the last meeting minutes link above from the reminder e-mail that goes out._
@@ -45,14 +47,35 @@ For example,
 
 If the item is incomplete, it should be re-actioned to the same or a new person until it is complete and can be taken off the agenda.
 
-### #topic Updates from the core team
+### #topic Quick Decision Topics
+
+This is a standing topic for anyone to throw out very quick topics that need an answer/vote. Discussions should be limited to 2-3 minutes.
+
+### #topic Notes from the Core
 
 This standing topic is a chance for anybody working on the framework directly to share what they are doing so that everyone is aware.  For example, this may a good time for core developers to share some debugging they've done or some processes they've discovered.
 
 ### #topic _insert agenda item here_
 …  
-### #topic Open discussion as time permits
-### #topic Items for next meeting
+### #topic New Business & Open Discussion
+
+Participants should have replied to last weeks announcement e-mail if they have any topics they want added.
+
+### #topic Next Weeks Agenda
+
+Add a `#info` for any topics for next week.
+
+**Example:**
+
+    #topic Next Meeting's Agenda
+    #info Community Project Checkin
+    #info - Website, Build Tools, SC.TableView, New Guides, TodosMVC, Responsive Docs page, Community Learning app
+    #info Quick Decision Topics
+    #info - Open floor for any “hey let’s figure this small thing out right now” topics.
+    #info Notes from the Core
+    #info New Business & Open Discussion
+    #info - Please respond to the weekly meeting announcement e-mail to propose additions for next week.
+
 ### #endmeeting
 
 ## Housekeeping Guide
