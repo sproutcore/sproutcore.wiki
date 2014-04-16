@@ -91,3 +91,5 @@ Along the lines of the above idea of making style a property, views would inheri
   1. SC.FileView: File upload view.
   1. SC.MapView: Google (other?) map view.
   1. SC.NavigationView + SC.NavigationController: iOS style integrated navigation view
+1. Allow statechart to act as delegates. For example, views could set the application statechart as display delegate, which would in effect consult the current state for display decisions.
+1. Move core statechart into core foundation, separated from application statechart specifics.
