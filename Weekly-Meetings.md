@@ -79,7 +79,10 @@ Add a `#info` for any topics for next week.
 ## Housekeeping Guide
 
 - Only the chair is able to set the topic, start and end meetings.
-- Any member can add actions with #action.  The format should be:  
-    #action _nickname_ To _do some action_.  
-- Any member can provide information items with #info.  The format should be:  
-    #info _Some information_.  
+- Any member can add actions with #action.  The format should be:
+ 
+        #action nickname To do some action.
+
+- Any member can provide information items with #info.  The format should be:
+
+        #info Some information.
