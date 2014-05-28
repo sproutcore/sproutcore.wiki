@@ -16,30 +16,18 @@ Once the list is pasted, the chair starts the first topic and opens the floor fo
 **Example:**
 
     #topic This Week's Agenda
-    #info Review of Previous Minutes
     #info Community Project Checkin
     #info - Website, Build Tools, SC.TableView, New Guides, TodosMVC, Responsive Docs page, Community Learning App
     #info Quick Decision Topics
     #info - Open floor for any “hey let’s figure this small thing out right now” topics.
     #info Notes from the Core
+    #info Review of Previous Minutes
     #info New Business & Open Discussion
     #info - Please respond to the weekly meeting announcement e-mail to propose additions for next week.
     #info Next Weeks Agenda
     #link http://sproutcore.weidestraat.nl/meetbot/sproutcore/2014/sproutcore.2014-04-02-15.08.html (last meetings minutes)
 
 _**Note:** You can pull the last meeting minutes link above from the reminder e-mail that goes out._
-
-### #topic Review of Previous Minutes
-
-The chair will ask each person with a previous action item to paste an update on their item.  The format should be,
-
-    #info Update - '_short title of action_': _the person's update on the action_.
-
-For example,
-
-    #info Update - 'Check out cost of alternate domain host': I checked their website and it seems to be more expensive.  No further action is required.
-
-If the item is incomplete, it should be re-actioned to the same or a new person until it is complete and can be taken off the agenda.
 
 ### #topic Community Project Checkin
 
@@ -55,6 +43,19 @@ This standing topic is a chance for anybody working on the framework directly to
 
 ### #topic _insert agenda item here_
 …  
+
+### #topic Review of Previous Minutes
+
+The chair will ask each person with a previous action item to paste an update on their item.  The format should be,
+
+    #info Update - '_short title of action_': _the person's update on the action_.
+
+For example,
+
+    #info Update - 'Check out cost of alternate domain host': I checked their website and it seems to be more expensive.  No further action is required.
+
+If the item is incomplete, it should be re-actioned to the same or a new person until it is complete and can be taken off the agenda.
+
 ### #topic New Business & Open Discussion
 
 Participants should have replied to last weeks announcement e-mail if they have any topics they want added.
