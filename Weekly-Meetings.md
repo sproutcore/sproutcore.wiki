@@ -72,6 +72,7 @@ Add a `#info` for any topics for next week.
     #info Quick Decision Topics
     #info - Open floor for any “hey let’s figure this small thing out right now” topics.
     #info Notes from the Core
+    #info Review of Previous Minutes
     #info New Business & Open Discussion
     #info - Please respond to the weekly meeting announcement e-mail to propose additions for next week.
 
