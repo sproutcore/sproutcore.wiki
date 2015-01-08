@@ -26,16 +26,21 @@ SproutCore's documentation is generated using the JSDoc toolkit with a custom te
       to improve the _look_ and **feel** of the documentation.
       
       For example,
-          var myOb = MyApp.MyClass.create({
-            thisProp: 'success'
+
+          var myObj = MyApp.MyClass.create({
+            isValid: false
           });
+
+          myObj.get('thisProp'); // 'fail' <-- 
 
       @type String
       @default 'fail'
       @see MyApp.MyParentClass#thatProp
       @since Version 1.10
      */
-     thisProp: 'fail'
+     thisProp: function () {
+       return this.get('isValid') ? 'success' : 'fail';
+     }.property('isValid')
 
 # Methods
 
