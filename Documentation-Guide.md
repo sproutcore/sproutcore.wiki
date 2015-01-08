@@ -10,6 +10,7 @@ SproutCore's documentation is generated using the JSDoc toolkit with a custom te
 
 ## Optional tags
 
+* **@readonly** - To indicate that a property should not be set.
 * **@deprecated** Version _version_ - The version that the property was deprecated.  When using deprecated, you can add deprecation notes inside the body of the property description.
 * **@since** Version _version_ - The version that the property was added.  This is useful if a property is later added to an existing class.
 * **@see** _link_ - Links to other relevant information.
