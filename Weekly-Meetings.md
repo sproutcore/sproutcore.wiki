@@ -1,6 +1,6 @@
 # Hosting Weekly Meetings
 
-Meetings are held weekly on IRC (#sproutcore) at 15:00GMT.
+Meetings are held weekly on IRC (#sproutcore) at 15:00UTC.
 
 ## Meeting Template
 
