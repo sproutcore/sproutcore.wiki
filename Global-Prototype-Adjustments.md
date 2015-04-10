@@ -155,6 +155,14 @@ At the same time the options are explored how these changes can be removed from 
 
 .freeze
 
+## Copyable mixin
+
+.isCopyable
+
+.copy
+
+.frozenCopy
+
 ## Observable mixin
 
 .isObservable
