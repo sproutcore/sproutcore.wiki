@@ -1,9 +1,9 @@
 This page contains an overview on which global prototypes are changed by SproutCore and how. 
 At the same time the options are explored how these changes can be removed from the global prototypes.
 
-# Function
+### Function
 
-## Runtime fw
+#### Runtime fw
 
 .property()
 
@@ -15,19 +15,19 @@ At the same time the options are explored how these changes can be removed from 
 
 .observes()
 
-# core_foundation fw
+#### core_foundation fw
 
 .invokeLater()
 
-# String
+### String
 
-## runtime fw, ext/string
+#### runtime fw, ext/string
 
 .fmt
 
 .w
 
-## core_foundation fw
+#### core_foundation fw
 
 .capitalize
 
@@ -45,7 +45,7 @@ At the same time the options are explored how these changes can be removed from 
 
 .mult
 
-## core_foundation / system / string.js
+#### core_foundation / system / string.js
 
 .loc
 
@@ -53,7 +53,7 @@ At the same time the options are explored how these changes can be removed from 
 
 .locLayout
 
-### IE only
+##### IE only
 
 .trim
 
@@ -61,17 +61,17 @@ At the same time the options are explored how these changes can be removed from 
 
 .trimRight
 
-# Date
+### Date
 
 .now
 
-# Number
+### Number
 
 .ordinal
 
-# Array
+### Array
 
-## ext/array
+#### ext/array
 
 .replace
 
@@ -81,7 +81,7 @@ At the same time the options are explored how these changes can be removed from 
 
 .lastIndexOf
 
-## Core Array
+#### Core Array
 
 .isSCArray
 
@@ -173,7 +173,7 @@ At the same time the options are explored how these changes can be removed from 
 
 ._array_notifyRangeObservers
 
-## Enumerable mixin
+#### Enumerable mixin
 
 .nextObject
 
@@ -209,7 +209,7 @@ At the same time the options are explored how these changes can be removed from 
 
 .setEach
 
-## Freezable mixin
+#### Freezable mixin
 
 .isFreezable
 
@@ -217,7 +217,7 @@ At the same time the options are explored how these changes can be removed from 
 
 .freeze
 
-## Copyable mixin
+#### Copyable mixin
 
 .isCopyable
 
@@ -225,7 +225,7 @@ At the same time the options are explored how these changes can be removed from 
 
 .frozenCopy
 
-## Observable mixin
+#### Observable mixin
 
 .isObservable
 
