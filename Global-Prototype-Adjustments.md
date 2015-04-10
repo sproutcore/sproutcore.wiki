@@ -3,6 +3,8 @@ At the same time the options are explored how these changes can be removed from 
 
 # Function
 
+## Runtime fw
+
 .property()
 
 .cacheable()
@@ -13,11 +15,71 @@ At the same time the options are explored how these changes can be removed from 
 
 .observes()
 
+# core_foundation fw
+
+.invokeLater()
+
 # String
+
+## runtime fw, ext/string
+
+.fmt
+
+.w
+
+## core_foundation fw
+
+.capitalize
+
+.camelize
+
+.decamelize
+
+.dasherize
+
+.escapeCssIdForSelector
 
 .loc
 
+.locWithDefault
+
+.mult
+
+## core_foundation / system / string.js
+
+.loc
+
+.locMetric
+
+.locLayout
+
+### IE only
+
+.trim
+
+.trimLeft
+
+.trimRight
+
+# Date
+
+.now
+
+# Number
+
+.ordinal
+
 # Array
+
+## ext/array
+
+.replace
+
+.unknownProperty
+
+.indexOf
+
+.lastIndexOf
 
 ## Core Array
 
