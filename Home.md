@@ -7,3 +7,4 @@ Welcome to the SproutCore wiki!
 * Learn about the SproutCore project's [weekly meetings](https://github.com/sproutcore/sproutcore/wiki/Weekly-Meetings).
 * View proposals that have been accepted [here](https://github.com/sproutcore/sproutcore/wiki/Work-Orders).
 * Check the progress of proposals and volunteer your efforts [here](https://github.com/sproutcore/sproutcore/wiki/Work-Logs).
+* [Code snippets]
