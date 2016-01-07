@@ -1,5 +1,3 @@
-# Using a free text search field to filter records
-
 The solution for this often occurring problem is not exactly straightforward, especially not when you are (relatively) new to SproutCore.
 
 The solution exists of using two controllers instead of one, where one controller contains the full list of records, and the second controller only contains the filtered records. The contents of the search field is bound to one of the controllers, and whenever the search content changes, the records will be filtered.
