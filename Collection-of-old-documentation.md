@@ -8,7 +8,7 @@ What SproutCore is designed to do, and where it excels compared to other framewo
 [[Programming Guides]]
 This is an in depth series of articles explaining the functionality of components that form SproutCore.
 Not all parts are complete.
-* [The Basics](ProgrammingGuide/TheBasics)
+* [The Basics](ProgrammingGuide_TheBasics)
 * Runtime
 * DataStore
 * Views
