@@ -1,3 +1,5 @@
+(by Charles Jolley)
+
 SproutCore is an open-source platform for building fast rich cloud applications on the web.  Specifically, the tools we develop are suitable for building large-scale applications that scale to many millions of users across many different devices. 
  
 ## Why Now?
