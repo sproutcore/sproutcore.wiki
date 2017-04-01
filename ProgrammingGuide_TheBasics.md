@@ -1,3 +1,5 @@
+(Note: as you can see this is mainly a layout, but contains some valid points. The part of the Buildtools being written in Ruby is deprecated, as the project has switched to the NodeJS based BT).
+
 i.e. what is a cloud application
  
 * Modern web browsers can be used to build fully-functional applications that have the same richness, responsiveness, and even offline capabilities as native desktop or phone apps.
